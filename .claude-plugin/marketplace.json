@@ -1,0 +1,21 @@
+{
+  "name": "shanks-personal",
+  "owner": {"name": "Shanks"},
+  "metadata": {
+    "description": "Personal Claude Code plugins ported from the Codex personal marketplace."
+  },
+  "plugins": [
+    {
+      "name": "ppt-maker",
+      "source": "./ppt-maker",
+      "description": "Source-grounded PPT planning, full design gallery and choice, and editable native PowerPoint production.",
+      "category": "productivity"
+    },
+    {
+      "name": "rfp-response-checker-plus",
+      "source": "./rfp-response-checker-plus",
+      "description": "RFP requirement extraction, coverage checking, evidence-linked proposal drafting, competitor comparison and Word/PDF/Excel exports.",
+      "category": "productivity"
+    }
+  ]
+}

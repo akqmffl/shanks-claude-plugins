@@ -1,0 +1,5052 @@
+{
+ "repositories": [
+  {
+   "repository": "aymenfurter/rfp-agent",
+   "commit": "21768339697512632e98ebee46e5eb776e39733a",
+   "trackedFiles": 79,
+   "branches": [
+    "  origin/HEAD -> origin/main",
+    "  origin/main"
+   ],
+   "submodules": [],
+   "lfsFiles": [],
+   "files": [
+    {
+     "path": ".devcontainer/devcontainer.json",
+     "bytes": 908,
+     "sha256": "64e63d2601b806f74018ad055b1814206836c12aa219372344b1cb2f56f7041a",
+     "lines": 22,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": ".env.example",
+     "bytes": 946,
+     "sha256": "2eab6226f19e7131f7bdee88fb98c86d8940ae8ac0b4433c9186618803382047",
+     "lines": 35,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": ".gitignore",
+     "bytes": 74,
+     "sha256": "9c52d0bd0e3125ecd2767d26a4113ab258692db32009a0f18708f93f87ba1226",
+     "lines": 8,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "README.md",
+     "bytes": 1884,
+     "sha256": "73321f1ea46bbdfe06245471cdf711f19b9eff13a6f4a1770d5b1152193ddc57",
+     "lines": 65,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "app/__init__.py",
+     "bytes": 40,
+     "sha256": "285b663ae10904830a4ed5db3b96def3aedc78717f76c52a37c293bdb02787d9",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/api/__init__.py",
+     "bytes": 32,
+     "sha256": "df78ec11fc6c1007b0bf116a00ea7b802f8a48c7dd1e9a8f389f70332bedc933",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/api/routes/__init__.py",
+     "bytes": 26,
+     "sha256": "2f6aea91816c192094d509e482bc399e00a2b1398b50f1fbe3bb97ddeb2cd8d0",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/api/routes/criteria.py",
+     "bytes": 12797,
+     "sha256": "75d9bde3527bfe696e835698792cfa861eee67821e607b38684662b2fd43ba21",
+     "lines": 374,
+     "symbols": [
+      {
+       "name": "get_criteria_service",
+       "line": 27,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_criteria",
+       "line": 36,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria",
+       "line": 84,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criterion",
+       "line": 147,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "bulk_update_criteria",
+       "line": 168,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "update_criterion",
+       "line": 202,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "approve_criterion",
+       "line": 229,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "reject_criterion",
+       "line": 252,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria_statistics",
+       "line": 279,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "auto_categorize_criteria",
+       "line": 294,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "CriterionValidationRequest",
+       "line": 330,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "validate_criterion_with_agent",
+       "line": 337,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/api/routes/documents.py",
+     "bytes": 9285,
+     "sha256": "10fb4169a8887ab1bfa54017886c62f1f177fd0f078bb8d2d2ebbb13bb0c4d15",
+     "lines": 270,
+     "symbols": [
+      {
+       "name": "get_document_service",
+       "line": 22,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "upload_document",
+       "line": 28,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_document",
+       "line": 71,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document_statistics",
+       "line": 127,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "list_documents",
+       "line": 144,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document",
+       "line": 179,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document_content",
+       "line": 200,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "delete_document",
+       "line": 244,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/core/__init__.py",
+     "bytes": 35,
+     "sha256": "b9ccc0ea465b76160254ecb7b144127ae6bb1a325ac1232a7a41514e7646a123",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/core/config.py",
+     "bytes": 1861,
+     "sha256": "dd6255f75b7964b8ed40563f2206e6c4f9bef45704e859f54253cec4b5bafd39",
+     "lines": 67,
+     "symbols": [
+      {
+       "name": "Settings",
+       "line": 9,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "get_settings",
+       "line": 65,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "Config",
+       "line": 59,
+       "kind": "ClassDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/core/exceptions.py",
+     "bytes": 876,
+     "sha256": "dfc69bcaa6c179cdacb55f535d8cc4f61c9dccd2b20e7880f395925da147734a",
+     "lines": 36,
+     "symbols": [
+      {
+       "name": "RFPAgentException",
+       "line": 4,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentProcessingError",
+       "line": 13,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "FileValidationError",
+       "line": 18,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaExtractionError",
+       "line": 23,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "ConfigurationError",
+       "line": 28,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DatabaseError",
+       "line": 33,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 7,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/core/logging.py",
+     "bytes": 1798,
+     "sha256": "98491a776e7503cb19d1bd46b1087e599355b2b7bd8eef6246d39c026a242dfe",
+     "lines": 58,
+     "symbols": [
+      {
+       "name": "setup_logging",
+       "line": 7,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/models/__init__.py",
+     "bytes": 31,
+     "sha256": "b92bc4914f216b49130e02f11fd3aa102fe3a5afad6b36cac146c6308b33c974",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/models/criteria.py",
+     "bytes": 3690,
+     "sha256": "d3cea0f68c8b1f56cbe13fcea07e51153b682f6c639ccb9efaa867612cb12bd3",
+     "lines": 113,
+     "symbols": [
+      {
+       "name": "CriteriaCategory",
+       "line": 8,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaStatus",
+       "line": 20,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaPriority",
+       "line": 29,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaExtraction",
+       "line": 37,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "Criterion",
+       "line": 50,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaUpdateRequest",
+       "line": 79,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaBulkUpdateRequest",
+       "line": 88,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaStatistics",
+       "line": 95,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaResponse",
+       "line": 104,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "validate_criterion_text",
+       "line": 73,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/models/document.py",
+     "bytes": 2938,
+     "sha256": "a995baa93d1011a2c484979d4d428811a89cccae1d153beca9201f2b80956bb8",
+     "lines": 89,
+     "symbols": [
+      {
+       "name": "DocumentStatus",
+       "line": 8,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentType",
+       "line": 16,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentUploadRequest",
+       "line": 35,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentMetadata",
+       "line": 48,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentProcessingResult",
+       "line": 70,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentResponse",
+       "line": 84,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "validate_filename",
+       "line": 42,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/__init__.py",
+     "bytes": 31,
+     "sha256": "bff31e49acd2fc695a250d30c6da2440bb488af8a48acc5d1c2a3aa162a4cdf9",
+     "lines": 1,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/ai_agent_service.py",
+     "bytes": 16030,
+     "sha256": "4e70ce293f013b4417fee85dce4ac30c5afeb860027166e14841779df9aaabd2",
+     "lines": 354,
+     "symbols": [
+      {
+       "name": "AgentValidationResult",
+       "line": 24,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "AIAgentService",
+       "line": 34,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 37,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "initialize_agents",
+       "line": 73,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_create_agent",
+       "line": 91,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "validate_criterion",
+       "line": 120,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_get_or_create_agent",
+       "line": 197,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "cleanup_agents",
+       "line": 211,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_extract_agent_response",
+       "line": 225,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_get_last_agent_message",
+       "line": 328,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 112,
+       "text": "You are an expert RFP analyst. Your task is to validate if a given criterion is met by a specified product/service, based on the provided document summary and web research. Provide a clear 'yes' or 'no' answer, a justification, and cite your sources. YOU MUST ALWAYS PROVIDE FULL URLs TO YOUR SOURCES"
+      },
+      {
+       "line": 184,
+       "text": "You are a summarization expert. Extract the final decision, summary, and references from the agent's response. Please include all references (full URL as provided). ONLY RETURN A SINGLE OBJECT."
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/criteria_extraction.py",
+     "bytes": 23323,
+     "sha256": "f828a6626cd29a20d7c5a8940132e20888022c245fb36ecc16bec7c3bb2a9e52",
+     "lines": 555,
+     "symbols": [
+      {
+       "name": "ExtractedCriterion",
+       "line": 23,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaExtractionResult",
+       "line": 33,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaCategorization",
+       "line": 40,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaExtractionService",
+       "line": 52,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 55,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_criteria_from_content",
+       "line": 80,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_split_content_semantically",
+       "line": 145,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_extract_criteria_from_chunk",
+       "line": 200,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_fallback_criteria_extraction",
+       "line": 273,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "categorize_criteria",
+       "line": 350,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_extractions_to_criteria",
+       "line": 412,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_determine_category_from_text",
+       "line": 447,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_determine_priority_from_text",
+       "line": 498,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_extract_keywords_from_text",
+       "line": 525,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_extract_requirements_from_text",
+       "line": 538,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 241,
+       "text": "You are an expert at analyzing procurement documents (RFPs, RFQs, tenders) and extracting requirements and criteria. \n                        You work with documents in multiple languages including German, English, French, and others.\n                        Extract ALL requirements in exactly the structure given (same granularity as in the document)."
+      },
+      {
+       "line": 395,
+       "text": "You are an expert at categorizing RFP criteria. Assign each criterion to exactly one of the 6 specified categories."
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/criteria_service.py",
+     "bytes": 21003,
+     "sha256": "0a89d536ed26379cd481081dba554f55457042728362131886e7dc291361e95d",
+     "lines": 554,
+     "symbols": [
+      {
+       "name": "CriteriaServiceInterface",
+       "line": 31,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "CriteriaService",
+       "line": 134,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "extract_criteria_from_document",
+       "line": 35,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_extractions_to_criteria",
+       "line": 44,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria",
+       "line": 52,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criterion",
+       "line": 66,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "update_criterion",
+       "line": 71,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "bulk_update_criteria",
+       "line": 81,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "approve_criterion",
+       "line": 89,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "reject_criterion",
+       "line": 98,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria_statistics",
+       "line": 108,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "auto_categorize_criteria",
+       "line": 116,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "validate_criterion_with_agent",
+       "line": 124,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "__init__",
+       "line": 137,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_criteria_from_document",
+       "line": 148,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_extractions_to_criteria",
+       "line": 204,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria",
+       "line": 243,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criterion",
+       "line": 281,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "update_criterion",
+       "line": 285,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "bulk_update_criteria",
+       "line": 316,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "approve_criterion",
+       "line": 339,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "reject_criterion",
+       "line": 351,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_criteria_statistics",
+       "line": 364,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "auto_categorize_criteria",
+       "line": 400,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "extract_criteria_from_document",
+       "line": 453,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "validate_criterion_with_agent",
+       "line": 509,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/document_intelligence.py",
+     "bytes": 10642,
+     "sha256": "bb5dd483dc212778a338eda6e66a3fa00f8fc5f7a42b2294b629dbe6f538df9e",
+     "lines": 235,
+     "symbols": [
+      {
+       "name": "DocumentClassificationResult",
+       "line": 19,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentIntelligenceService",
+       "line": 27,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 30,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_markdown_from_pdf",
+       "line": 71,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "classify_document_type",
+       "line": 122,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_llm_classify_document",
+       "line": 164,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 214,
+       "text": "You are an expert document classifier specializing in procurement and RFP documents. Analyze the content carefully and provide accurate classification with appropriate confidence levels."
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/document_service.py",
+     "bytes": 16934,
+     "sha256": "e286777608cbc7949ae63460ee4e8254c1b92235e60b66512301ff8398b8a4b7",
+     "lines": 408,
+     "symbols": [
+      {
+       "name": "DocumentServiceInterface",
+       "line": 31,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "DocumentService",
+       "line": 75,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "upload_document",
+       "line": 35,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_document",
+       "line": 44,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document",
+       "line": 49,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_documents",
+       "line": 54,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "delete_document",
+       "line": 65,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document_content",
+       "line": 70,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "__init__",
+       "line": 78,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "initialize_ai_agents",
+       "line": 91,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "upload_document",
+       "line": 99,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "process_document",
+       "line": 143,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document",
+       "line": 279,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_documents",
+       "line": 283,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "delete_document",
+       "line": 305,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document_content",
+       "line": 329,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_validate_file",
+       "line": 336,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_process_pdf",
+       "line": 354,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_process_excel",
+       "line": 367,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "cleanup_ai_agents",
+       "line": 380,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "get_document_statistics",
+       "line": 388,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/excel_processing.py",
+     "bytes": 7410,
+     "sha256": "d6b2547bd61b7529a85cc421be3e9e4d2d79d37cb6f23f3fa0a08829876eea94",
+     "lines": 205,
+     "symbols": [
+      {
+       "name": "ExcelProcessingService",
+       "line": 14,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 17,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "convert_excel_to_markdown",
+       "line": 21,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "_clean_dataframe",
+       "line": 83,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_criteria_keywords",
+       "line": 118,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "analyze_excel_structure",
+       "line": 144,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "app/services/summarization_service.py",
+     "bytes": 4720,
+     "sha256": "144f0dcadb91db79f6e5047ea0e15ea81d92e13518371148ccb9afe07af877ee",
+     "lines": 120,
+     "symbols": [
+      {
+       "name": "SummaryResult",
+       "line": 16,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "SummarizationService",
+       "line": 21,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 24,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_split_content_semantically",
+       "line": 46,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "summarize_content",
+       "line": 65,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 66,
+       "text": "\n        Summarize content using a map-reduce strategy.\n        \n        Args:\n            content: The document content to summarize.\n            \n        Returns:\n            A concise summary of the content.\n        "
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "create_test_pdf.py",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "lines": 0,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "docs/architecture.png",
+     "bytes": 226083,
+     "sha256": "f7754ce16099178e9167ebc32bccee13bd6a360256b5f2f90fbc9a0fb78aba55",
+     "kind": "binary_asset"
+    },
+    {
+     "path": "index.html",
+     "bytes": 48046,
+     "sha256": "006b5cdd12b0faa3948368d9942e7f291c1986e5b2c687cbc307611f22c52c5a",
+     "lines": 842,
+     "kind": "source"
+    },
+    {
+     "path": "main.py",
+     "bytes": 3428,
+     "sha256": "eee559877b62b40a600cad862dafa98b96b542c53f540964bb4592f7d5ea6d56",
+     "lines": 124,
+     "symbols": [
+      {
+       "name": "lifespan",
+       "line": 21,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "health_check",
+       "line": 85,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "api_info",
+       "line": 95,
+       "kind": "AsyncFunctionDef"
+      },
+      {
+       "name": "serve_index",
+       "line": 110,
+       "kind": "AsyncFunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "requirements.txt",
+     "bytes": 553,
+     "sha256": "277fdd6e1c9b71d5c6e34504cf62edf7a1f0687d8a3a1e723bc1807297267ca6",
+     "lines": 31,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "static/.gitkeep",
+     "bytes": 59,
+     "sha256": "8e9e747806f99cb31571ea994303bee577982fa86f6ee4c1b02ef61f7c4707bc",
+     "lines": 1,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "static/css/base/reset.css",
+     "bytes": 473,
+     "sha256": "77ab53636e0d6e02bf2ad90afeb901bedbcda2323d9b26d034ecb37babbbd21a",
+     "lines": 21,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/base/typography.css",
+     "bytes": 1402,
+     "sha256": "d51e6f43269f4a212b14b4208c7bf07395ce66f3d397122540c7e19a7d0cb1a7",
+     "lines": 74,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/base/variables.css",
+     "bytes": 2411,
+     "sha256": "95bd9b534570b129d09627631803890457f54339e1baf43b31bf381e8ec8ca1c",
+     "lines": 91,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/badges.css",
+     "bytes": 4280,
+     "sha256": "7b38cab6f98c9c40626ff325b77106e216e3d26d9f2b7000a496622dac9ccd7a",
+     "lines": 186,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/buttons.css",
+     "bytes": 3024,
+     "sha256": "804647395cfd9c9beb487ccbe20698e25d66ba44ada9d124f18a8423cbc880c4",
+     "lines": 139,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/cards.css",
+     "bytes": 11620,
+     "sha256": "18afa5ff780bc2728d22b162a479a369c85ec7a6b044f9bca6d06f4490c1bf7b",
+     "lines": 523,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/charts.css",
+     "bytes": 798,
+     "sha256": "332388653de404f06971c44f3179890f8110077ffee46acd3daf32cb810428c9",
+     "lines": 41,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/competitive.css",
+     "bytes": 13532,
+     "sha256": "0f16291cf5d2a7dd4f5e5c12226700db04684267322197fe63d65d02aa053463",
+     "lines": 688,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/forms.css",
+     "bytes": 5121,
+     "sha256": "4b5452f829692456c8276db70dfeb75c8e347e8f049cb0ce6245317867f493c1",
+     "lines": 236,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/modals.css",
+     "bytes": 1410,
+     "sha256": "f2934daac5393199e8c77a3a1188bb0aef51ebdbf03c3a28aa1ddb04ce42a41d",
+     "lines": 71,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/notifications.css",
+     "bytes": 7156,
+     "sha256": "16793256335ca5fc152b017b14b4d65fbc2139dc7fd8b3470f77c28c9724534d",
+     "lines": 321,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/progress.css",
+     "bytes": 1890,
+     "sha256": "a451ec562bbe6eea2350c28ae86a0c0e05d3f5bc9ebc6b831682e44d66819e86",
+     "lines": 83,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/components/tables.css",
+     "bytes": 4928,
+     "sha256": "7f0b60013632cea7d1eeba1ed8d65588b2891a3a7c22e99ae02f4db08e2119ad",
+     "lines": 235,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/main.css",
+     "bytes": 16455,
+     "sha256": "23407024659a6dd06efbdfc16c5048e62aa947af8e46f541a35059e7ecb4a2fa",
+     "lines": 816,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/responsive/mobile.css",
+     "bytes": 638,
+     "sha256": "5944c0b43eaa30ceaad00890882038386c90d19739f339520a7a8a772ab24a08",
+     "lines": 35,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/responsive/tablet.css",
+     "bytes": 1021,
+     "sha256": "82961b294a5c6e596b04c94effe5af4cda4f84125238347726f20d05ab7545f8",
+     "lines": 54,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/sections/competitive.css",
+     "bytes": 694,
+     "sha256": "6a4e559d37d6a1a7dec31d890f175439351f316c73c00c4a254055889339c885",
+     "lines": 35,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/sections/header.css",
+     "bytes": 945,
+     "sha256": "9fc592175f44eb055de7aa055b0f778e73321256e2289b6a68e91502a96dad18",
+     "lines": 50,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/sections/steps.css",
+     "bytes": 4981,
+     "sha256": "fbc0fcfb8e855983a160b004ae6d5a04de3d7499a824a8041f56785a4fbc2748",
+     "lines": 223,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/themes/dark.css",
+     "bytes": 1479,
+     "sha256": "f0509b8c5d178637f32ee502182714ab0d55b3beec44c20b56a336dac892fbe5",
+     "lines": 60,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/animations.css",
+     "bytes": 2373,
+     "sha256": "9db88080ce2483a7fe61092871f5a549d114ab43e1c502d4c952fb4705ca4e89",
+     "lines": 129,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/borders.css",
+     "bytes": 1270,
+     "sha256": "e912105096bc60b40949a3a5a3b4865b9899e4dd82247fd842ae7e10ba0129f2",
+     "lines": 39,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/colors.css",
+     "bytes": 1353,
+     "sha256": "f6747fb4eb7f4dba7553dc45ccc30ecaeaf97f2be30af54322f5c55af54322d5",
+     "lines": 33,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/display.css",
+     "bytes": 4103,
+     "sha256": "12579e6f79e966b9aea16a076dcf93a6b0510cf324049bb6960babf27118372c",
+     "lines": 127,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/layout.css",
+     "bytes": 1205,
+     "sha256": "f388ac9ba8d87e727ee52255e9471101677e7122d9937bf142f818da4c11ed69",
+     "lines": 44,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/sizing.css",
+     "bytes": 799,
+     "sha256": "756f4687c43136b63be769641ce4318b37cbe06c4f3468630068c76c7403a4a1",
+     "lines": 34,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utilities/spacing.css",
+     "bytes": 865,
+     "sha256": "8ba015927b59d08227c342affdee84cdd582c7d04730ab5edf57992a1da41e66",
+     "lines": 38,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utils/animations.css",
+     "bytes": 1283,
+     "sha256": "a297eece100ff3cb0731ba5d7897b3264909f55e291af2f411b8882ae6a3ca24",
+     "lines": 72,
+     "kind": "source"
+    },
+    {
+     "path": "static/css/utils/display.css",
+     "bytes": 914,
+     "sha256": "5ffb2866237018c35b203429a902c23e6164b637c6d0ddb69f47326a9417efad",
+     "lines": 37,
+     "kind": "source"
+    },
+    {
+     "path": "static/js/data/mock.js",
+     "bytes": 2559,
+     "sha256": "69583bfb8da22f5304338dee825380e06e1a9130536bbb3f98da5aebd2c080cf",
+     "lines": 62,
+     "symbols": [],
+     "kind": "example"
+    },
+    {
+     "path": "static/js/main.js",
+     "bytes": 40550,
+     "sha256": "2816654ffebb1c17b7cd1e3bc5587906bce39a0454a259c14ffec3a9e4f05072",
+     "lines": 1023,
+     "symbols": [
+      {
+       "name": "initializeApp",
+       "line": 24
+      },
+      {
+       "name": "setupEventListeners",
+       "line": 45
+      },
+      {
+       "name": "if",
+       "line": 48
+      },
+      {
+       "name": "if",
+       "line": 56
+      },
+      {
+       "name": "setupGlobalErrorHandling",
+       "line": 63
+      },
+      {
+       "name": "if",
+       "line": 69
+      },
+      {
+       "name": "if",
+       "line": 81
+      },
+      {
+       "name": "initializeProductSpecification",
+       "line": 87
+      },
+      {
+       "name": "if",
+       "line": 93
+      },
+      {
+       "name": "function",
+       "line": 102
+      },
+      {
+       "name": "if",
+       "line": 106
+      },
+      {
+       "name": "if",
+       "line": 111
+      },
+      {
+       "name": "function",
+       "line": 128
+      },
+      {
+       "name": "updateProductDisplay",
+       "line": 134
+      },
+      {
+       "name": "if",
+       "line": 143
+      },
+      {
+       "name": "if",
+       "line": 147
+      },
+      {
+       "name": "if",
+       "line": 151
+      },
+      {
+       "name": "completeProductStep",
+       "line": 156
+      },
+      {
+       "name": "if",
+       "line": 160
+      },
+      {
+       "name": "if",
+       "line": 165
+      },
+      {
+       "name": "function",
+       "line": 175
+      },
+      {
+       "name": "if",
+       "line": 179
+      },
+      {
+       "name": "if",
+       "line": 191
+      },
+      {
+       "name": "if",
+       "line": 197
+      },
+      {
+       "name": "updateStatusSummary",
+       "line": 206
+      },
+      {
+       "name": "if",
+       "line": 208
+      },
+      {
+       "name": "resetToInitialState",
+       "line": 218
+      },
+      {
+       "name": "if",
+       "line": 229
+      },
+      {
+       "name": "if",
+       "line": 236
+      },
+      {
+       "name": "function",
+       "line": 255
+      },
+      {
+       "name": "if",
+       "line": 259
+      },
+      {
+       "name": "if",
+       "line": 278
+      },
+      {
+       "name": "for",
+       "line": 304
+      },
+      {
+       "name": "if",
+       "line": 323
+      },
+      {
+       "name": "if",
+       "line": 328
+      },
+      {
+       "name": "if",
+       "line": 330
+      },
+      {
+       "name": "if",
+       "line": 332
+      },
+      {
+       "name": "if",
+       "line": 334
+      },
+      {
+       "name": "catch",
+       "line": 348
+      },
+      {
+       "name": "if",
+       "line": 372
+      },
+      {
+       "name": "catch",
+       "line": 378
+      },
+      {
+       "name": "enableViewResponsesButton",
+       "line": 388
+      },
+      {
+       "name": "if",
+       "line": 391
+      },
+      {
+       "name": "if",
+       "line": 397
+      },
+      {
+       "name": "enableGenerateStepButtons",
+       "line": 405
+      },
+      {
+       "name": "if",
+       "line": 409
+      },
+      {
+       "name": "if",
+       "line": 418
+      },
+      {
+       "name": "completeGenerateStep",
+       "line": 428
+      },
+      {
+       "name": "if",
+       "line": 432
+      },
+      {
+       "name": "if",
+       "line": 437
+      },
+      {
+       "name": "if",
+       "line": 444
+      },
+      {
+       "name": "if",
+       "line": 459
+      },
+      {
+       "name": "if",
+       "line": 464
+      },
+      {
+       "name": "displayComplianceResults",
+       "line": 472
+      },
+      {
+       "name": "if",
+       "line": 475
+      },
+      {
+       "name": "if",
+       "line": 482
+      },
+      {
+       "name": "if",
+       "line": 487
+      },
+      {
+       "name": "if",
+       "line": 492
+      },
+      {
+       "name": "if",
+       "line": 497
+      },
+      {
+       "name": "updateGenerateProgress",
+       "line": 510
+      },
+      {
+       "name": "if",
+       "line": 514
+      },
+      {
+       "name": "if",
+       "line": 518
+      },
+      {
+       "name": "function",
+       "line": 524
+      },
+      {
+       "name": "if",
+       "line": 534
+      },
+      {
+       "name": "if",
+       "line": 552
+      },
+      {
+       "name": "if",
+       "line": 556
+      },
+      {
+       "name": "if",
+       "line": 577
+      },
+      {
+       "name": "if",
+       "line": 579
+      },
+      {
+       "name": "if",
+       "line": 582
+      },
+      {
+       "name": "catch",
+       "line": 586
+      },
+      {
+       "name": "if",
+       "line": 591
+      },
+      {
+       "name": "function",
+       "line": 625
+      },
+      {
+       "name": "if",
+       "line": 629
+      },
+      {
+       "name": "if",
+       "line": 636
+      },
+      {
+       "name": "if",
+       "line": 638
+      },
+      {
+       "name": "if",
+       "line": 641
+      },
+      {
+       "name": "if",
+       "line": 645
+      },
+      {
+       "name": "catch",
+       "line": 648
+      },
+      {
+       "name": "if",
+       "line": 653
+      },
+      {
+       "name": "function",
+       "line": 709
+      },
+      {
+       "name": "if",
+       "line": 711
+      },
+      {
+       "name": "function",
+       "line": 721
+      },
+      {
+       "name": "if",
+       "line": 723
+      },
+      {
+       "name": "function",
+       "line": 730
+      },
+      {
+       "name": "function",
+       "line": 741
+      },
+      {
+       "name": "if",
+       "line": 745
+      },
+      {
+       "name": "if",
+       "line": 758
+      },
+      {
+       "name": "if",
+       "line": 762
+      },
+      {
+       "name": "if",
+       "line": 772
+      },
+      {
+       "name": "if",
+       "line": 776
+      },
+      {
+       "name": "if",
+       "line": 783
+      },
+      {
+       "name": "if",
+       "line": 792
+      },
+      {
+       "name": "if",
+       "line": 796
+      },
+      {
+       "name": "catch",
+       "line": 804
+      },
+      {
+       "name": "if",
+       "line": 810
+      },
+      {
+       "name": "if",
+       "line": 814
+      },
+      {
+       "name": "function",
+       "line": 823
+      },
+      {
+       "name": "catch",
+       "line": 829
+      },
+      {
+       "name": "function",
+       "line": 834
+      },
+      {
+       "name": "if",
+       "line": 837
+      },
+      {
+       "name": "catch",
+       "line": 846
+      },
+      {
+       "name": "function",
+       "line": 851
+      },
+      {
+       "name": "catch",
+       "line": 857
+      },
+      {
+       "name": "initializeAnalysisHistory",
+       "line": 862
+      },
+      {
+       "name": "if",
+       "line": 864
+      },
+      {
+       "name": "function",
+       "line": 869
+      },
+      {
+       "name": "if",
+       "line": 870
+      },
+      {
+       "name": "if",
+       "line": 874
+      },
+      {
+       "name": "if",
+       "line": 875
+      },
+      {
+       "name": "function",
+       "line": 887
+      },
+      {
+       "name": "if",
+       "line": 889
+      },
+      {
+       "name": "if",
+       "line": 891
+      },
+      {
+       "name": "if",
+       "line": 919
+      },
+      {
+       "name": "catch",
+       "line": 923
+      },
+      {
+       "name": "createAnalysisHistoryModal",
+       "line": 939
+      },
+      {
+       "name": "if",
+       "line": 987
+      },
+      {
+       "name": "if",
+       "line": 988
+      },
+      {
+       "name": "function",
+       "line": 998
+      },
+      {
+       "name": "updateAnalysisHistoryButton",
+       "line": 1004
+      },
+      {
+       "name": "if",
+       "line": 1009
+      },
+      {
+       "name": "if",
+       "line": 1015
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/modals/competitive.js",
+     "bytes": 29757,
+     "sha256": "e51432fc441e2242fde1ab278d76a631195608fc610f5670350b431ff7c65984",
+     "lines": 780,
+     "symbols": [
+      {
+       "name": "showCompetitiveTable",
+       "line": 12
+      },
+      {
+       "name": "if",
+       "line": 14
+      },
+      {
+       "name": "if",
+       "line": 19
+      },
+      {
+       "name": "hideCompetitiveTable",
+       "line": 30
+      },
+      {
+       "name": "if",
+       "line": 32
+      },
+      {
+       "name": "populateCompetitiveTable",
+       "line": 37
+      },
+      {
+       "name": "if",
+       "line": 44
+      },
+      {
+       "name": "setupCompetitiveEventListeners",
+       "line": 69
+      },
+      {
+       "name": "if",
+       "line": 75
+      },
+      {
+       "name": "if",
+       "line": 79
+      },
+      {
+       "name": "if",
+       "line": 83
+      },
+      {
+       "name": "populateCompetitorFilter",
+       "line": 91
+      },
+      {
+       "name": "if",
+       "line": 104
+      },
+      {
+       "name": "filterCompetitiveTable",
+       "line": 118
+      },
+      {
+       "name": "initializeCompetitiveModal",
+       "line": 153
+      },
+      {
+       "name": "setupCompetitiveFilters",
+       "line": 157
+      },
+      {
+       "name": "if",
+       "line": 162
+      },
+      {
+       "name": "if",
+       "line": 166
+      },
+      {
+       "name": "if",
+       "line": 170
+      },
+      {
+       "name": "populateCompetitiveCharts",
+       "line": 175
+      },
+      {
+       "name": "if",
+       "line": 180
+      },
+      {
+       "name": "prepareChartData",
+       "line": 198
+      },
+      {
+       "name": "if",
+       "line": 209
+      },
+      {
+       "name": "initializeComplianceChart",
+       "line": 238
+      },
+      {
+       "name": "if",
+       "line": 243
+      },
+      {
+       "name": "function",
+       "line": 275
+      },
+      {
+       "name": "function",
+       "line": 287
+      },
+      {
+       "name": "initializeCategoryChart",
+       "line": 309
+      },
+      {
+       "name": "if",
+       "line": 314
+      },
+      {
+       "name": "function",
+       "line": 369
+      },
+      {
+       "name": "function",
+       "line": 388
+      },
+      {
+       "name": "getCategoriesFromAnalysis",
+       "line": 410
+      },
+      {
+       "name": "if",
+       "line": 419
+      },
+      {
+       "name": "if",
+       "line": 426
+      },
+      {
+       "name": "getCategoryResults",
+       "line": 440
+      },
+      {
+       "name": "if",
+       "line": 447
+      },
+      {
+       "name": "if",
+       "line": 455
+      },
+      {
+       "name": "formatCategoryName",
+       "line": 465
+      },
+      {
+       "name": "setupCompetitorSelection",
+       "line": 481
+      },
+      {
+       "name": "if",
+       "line": 493
+      },
+      {
+       "name": "updateCategoryChart",
+       "line": 514
+      },
+      {
+       "name": "if",
+       "line": 520
+      },
+      {
+       "name": "if",
+       "line": 547
+      },
+      {
+       "name": "function",
+       "line": 554
+      },
+      {
+       "name": "updateSideBySideComparison",
+       "line": 568
+      },
+      {
+       "name": "if",
+       "line": 573
+      },
+      {
+       "name": "if",
+       "line": 590
+      },
+      {
+       "name": "calculateOverallComplianceScore",
+       "line": 627
+      },
+      {
+       "name": "if",
+       "line": 628
+      },
+      {
+       "name": "calculateCategoryComplianceCount",
+       "line": 653
+      },
+      {
+       "name": "if",
+       "line": 656
+      },
+      {
+       "name": "calculateAverageCompetitorComplianceCount",
+       "line": 665
+      },
+      {
+       "name": "if",
+       "line": 670
+      },
+      {
+       "name": "if",
+       "line": 672
+      },
+      {
+       "name": "if",
+       "line": 676
+      },
+      {
+       "name": "getCategoryTotalCount",
+       "line": 692
+      },
+      {
+       "name": "getComplianceStatus",
+       "line": 696
+      },
+      {
+       "name": "if",
+       "line": 697
+      },
+      {
+       "name": "if",
+       "line": 699
+      },
+      {
+       "name": "getAdvantageIcon",
+       "line": 706
+      },
+      {
+       "name": "getAdvantageText",
+       "line": 715
+      },
+      {
+       "name": "prepareCategoryChartData",
+       "line": 724
+      },
+      {
+       "name": "if",
+       "line": 740
+      },
+      {
+       "name": "if",
+       "line": 745
+      },
+      {
+       "name": "if",
+       "line": 749
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/modals/criteria.js",
+     "bytes": 10556,
+     "sha256": "8332a25b378feee9383da3c88b6dc3c7ce553fe990cf4b0e0d43e245493bd73a",
+     "lines": 283,
+     "symbols": [
+      {
+       "name": "showCriteriaTable",
+       "line": 14
+      },
+      {
+       "name": "if",
+       "line": 16
+      },
+      {
+       "name": "if",
+       "line": 19
+      },
+      {
+       "name": "hideCriteriaTable",
+       "line": 31
+      },
+      {
+       "name": "if",
+       "line": 33
+      },
+      {
+       "name": "loadAndPopulateCriteriaTable",
+       "line": 38
+      },
+      {
+       "name": "if",
+       "line": 49
+      },
+      {
+       "name": "catch",
+       "line": 56
+      },
+      {
+       "name": "if",
+       "line": 59
+      },
+      {
+       "name": "populateCriteriaTable",
+       "line": 66
+      },
+      {
+       "name": "if",
+       "line": 70
+      },
+      {
+       "name": "truncateText",
+       "line": 99
+      },
+      {
+       "name": "escapeHtml",
+       "line": 104
+      },
+      {
+       "name": "setupCriteriaEventListeners",
+       "line": 111
+      },
+      {
+       "name": "if",
+       "line": 117
+      },
+      {
+       "name": "if",
+       "line": 121
+      },
+      {
+       "name": "if",
+       "line": 125
+      },
+      {
+       "name": "filterCriteriaTable",
+       "line": 134
+      },
+      {
+       "name": "editCriterion",
+       "line": 152
+      },
+      {
+       "name": "if",
+       "line": 155
+      },
+      {
+       "name": "if",
+       "line": 187
+      },
+      {
+       "name": "if",
+       "line": 203
+      },
+      {
+       "name": "catch",
+       "line": 209
+      },
+      {
+       "name": "if",
+       "line": 241
+      },
+      {
+       "name": "if",
+       "line": 243
+      },
+      {
+       "name": "catch",
+       "line": 248
+      },
+      {
+       "name": "approveCriterion",
+       "line": 254
+      },
+      {
+       "name": "if",
+       "line": 263
+      },
+      {
+       "name": "catch",
+       "line": 270
+      },
+      {
+       "name": "initializeCriteriaModal",
+       "line": 280
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/modals/index.js",
+     "bytes": 729,
+     "sha256": "f3f4309681577a1e617ccdf8c30384f228025c36254f6dc6cfbe252ffff1b08b",
+     "lines": 22,
+     "symbols": [
+      {
+       "name": "initializeModals",
+       "line": 6
+      },
+      {
+       "name": "hideAllModals",
+       "line": 16
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/modals/logs.js",
+     "bytes": 1477,
+     "sha256": "3f87153b6dbd16db6a06d855b412c9832a5d45ce0f64cfa3b7e12db0403670c5",
+     "lines": 45,
+     "symbols": [
+      {
+       "name": "initializeLogsModal",
+       "line": 1
+      },
+      {
+       "name": "showLogs",
+       "line": 6
+      },
+      {
+       "name": "if",
+       "line": 24
+      },
+      {
+       "name": "hideLogs",
+       "line": 39
+      },
+      {
+       "name": "if",
+       "line": 41
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/modals/responses.js",
+     "bytes": 4370,
+     "sha256": "6b43044cfd3a238a97cbcda3a235cefbf9946f5b26e94298b3d40329f07cc7ba",
+     "lines": 130,
+     "symbols": [
+      {
+       "name": "showResponsesTable",
+       "line": 12
+      },
+      {
+       "name": "if",
+       "line": 14
+      },
+      {
+       "name": "hideResponsesTable",
+       "line": 21
+      },
+      {
+       "name": "if",
+       "line": 23
+      },
+      {
+       "name": "populateResponsesTable",
+       "line": 28
+      },
+      {
+       "name": "setupResponsesEventListeners",
+       "line": 53
+      },
+      {
+       "name": "if",
+       "line": 58
+      },
+      {
+       "name": "if",
+       "line": 62
+      },
+      {
+       "name": "filterResponsesTable",
+       "line": 67
+      },
+      {
+       "name": "function",
+       "line": 93
+      },
+      {
+       "name": "if",
+       "line": 95
+      },
+      {
+       "name": "if",
+       "line": 97
+      },
+      {
+       "name": "function",
+       "line": 106
+      },
+      {
+       "name": "if",
+       "line": 108
+      },
+      {
+       "name": "initializeResponsesModal",
+       "line": 114
+      },
+      {
+       "name": "setupResponsesFilters",
+       "line": 119
+      },
+      {
+       "name": "if",
+       "line": 123
+      },
+      {
+       "name": "if",
+       "line": 127
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/steps/competitive.js",
+     "bytes": 63974,
+     "sha256": "c17a89315618aece40920b90a5169239aa7e679407eeb226676cf360ebf98aba",
+     "lines": 1634,
+     "symbols": [
+      {
+       "name": "initializeCompetitiveStep",
+       "line": 9
+      },
+      {
+       "name": "setupCompetitiveEventListeners",
+       "line": 44
+      },
+      {
+       "name": "if",
+       "line": 47
+      },
+      {
+       "name": "updateCompetitiveProductName",
+       "line": 53
+      },
+      {
+       "name": "if",
+       "line": 57
+      },
+      {
+       "name": "addCompetitor",
+       "line": 62
+      },
+      {
+       "name": "if",
+       "line": 63
+      },
+      {
+       "name": "if",
+       "line": 69
+      },
+      {
+       "name": "hideAddCompetitorModal",
+       "line": 82
+      },
+      {
+       "name": "if",
+       "line": 84
+      },
+      {
+       "name": "saveCompetitor",
+       "line": 90
+      },
+      {
+       "name": "if",
+       "line": 97
+      },
+      {
+       "name": "if",
+       "line": 102
+      },
+      {
+       "name": "if",
+       "line": 108
+      },
+      {
+       "name": "removeCompetitor",
+       "line": 132
+      },
+      {
+       "name": "if",
+       "line": 136
+      },
+      {
+       "name": "updateCompetitorsDisplay",
+       "line": 144
+      },
+      {
+       "name": "if",
+       "line": 155
+      },
+      {
+       "name": "if",
+       "line": 168
+      },
+      {
+       "name": "createCompetitorCard",
+       "line": 174
+      },
+      {
+       "name": "getStatusIcon",
+       "line": 206
+      },
+      {
+       "name": "getStatusText",
+       "line": 216
+      },
+      {
+       "name": "updateCompetitiveButtons",
+       "line": 226
+      },
+      {
+       "name": "if",
+       "line": 234
+      },
+      {
+       "name": "if",
+       "line": 235
+      },
+      {
+       "name": "if",
+       "line": 247
+      },
+      {
+       "name": "if",
+       "line": 249
+      },
+      {
+       "name": "runCompetitiveAnalysis",
+       "line": 261
+      },
+      {
+       "name": "if",
+       "line": 262
+      },
+      {
+       "name": "if",
+       "line": 268
+      },
+      {
+       "name": "if",
+       "line": 276
+      },
+      {
+       "name": "if",
+       "line": 298
+      },
+      {
+       "name": "if",
+       "line": 309
+      },
+      {
+       "name": "if",
+       "line": 312
+      },
+      {
+       "name": "for",
+       "line": 330
+      },
+      {
+       "name": "for",
+       "line": 344
+      },
+      {
+       "name": "if",
+       "line": 355
+      },
+      {
+       "name": "catch",
+       "line": 381
+      },
+      {
+       "name": "if",
+       "line": 428
+      },
+      {
+       "name": "if",
+       "line": 433
+      },
+      {
+       "name": "catch",
+       "line": 475
+      },
+      {
+       "name": "if",
+       "line": 488
+      },
+      {
+       "name": "calculateYourProductScore",
+       "line": 494
+      },
+      {
+       "name": "if",
+       "line": 502
+      },
+      {
+       "name": "determineAdvantage",
+       "line": 510
+      },
+      {
+       "name": "generateRecommendation",
+       "line": 516
+      },
+      {
+       "name": "if",
+       "line": 517
+      },
+      {
+       "name": "if",
+       "line": 519
+      },
+      {
+       "name": "if",
+       "line": 521
+      },
+      {
+       "name": "calculateOverallScore",
+       "line": 527
+      },
+      {
+       "name": "updateCompetitiveProgress",
+       "line": 540
+      },
+      {
+       "name": "if",
+       "line": 544
+      },
+      {
+       "name": "if",
+       "line": 548
+      },
+      {
+       "name": "showCompetitiveTable",
+       "line": 553
+      },
+      {
+       "name": "if",
+       "line": 554
+      },
+      {
+       "name": "if",
+       "line": 563
+      },
+      {
+       "name": "initializeComplianceChart",
+       "line": 573
+      },
+      {
+       "name": "if",
+       "line": 578
+      },
+      {
+       "name": "function",
+       "line": 610
+      },
+      {
+       "name": "function",
+       "line": 622
+      },
+      {
+       "name": "initializeCategoryChart",
+       "line": 644
+      },
+      {
+       "name": "if",
+       "line": 649
+      },
+      {
+       "name": "function",
+       "line": 694
+      },
+      {
+       "name": "function",
+       "line": 709
+      },
+      {
+       "name": "populateCompetitiveTable",
+       "line": 731
+      },
+      {
+       "name": "if",
+       "line": 738
+      },
+      {
+       "name": "getScoreDisplay",
+       "line": 785
+      },
+      {
+       "name": "hideCompetitiveTable",
+       "line": 794
+      },
+      {
+       "name": "if",
+       "line": 796
+      },
+      {
+       "name": "getCompetitiveStatus",
+       "line": 802
+      },
+      {
+       "name": "populateCompetitiveCharts",
+       "line": 817
+      },
+      {
+       "name": "prepareChartData",
+       "line": 831
+      },
+      {
+       "name": "if",
+       "line": 842
+      },
+      {
+       "name": "if",
+       "line": 853
+      },
+      {
+       "name": "getCategoriesFromAnalysis",
+       "line": 875
+      },
+      {
+       "name": "if",
+       "line": 884
+      },
+      {
+       "name": "if",
+       "line": 891
+      },
+      {
+       "name": "getCategoryResults",
+       "line": 905
+      },
+      {
+       "name": "if",
+       "line": 912
+      },
+      {
+       "name": "if",
+       "line": 920
+      },
+      {
+       "name": "formatCategoryName",
+       "line": 930
+      },
+      {
+       "name": "prepareCategoryChartData",
+       "line": 946
+      },
+      {
+       "name": "if",
+       "line": 962
+      },
+      {
+       "name": "if",
+       "line": 967
+      },
+      {
+       "name": "if",
+       "line": 971
+      },
+      {
+       "name": "setupCompetitorSelection",
+       "line": 1004
+      },
+      {
+       "name": "if",
+       "line": 1016
+      },
+      {
+       "name": "updateCategoryChart",
+       "line": 1037
+      },
+      {
+       "name": "if",
+       "line": 1045
+      },
+      {
+       "name": "if",
+       "line": 1055
+      },
+      {
+       "name": "updateSideBySideComparison",
+       "line": 1063
+      },
+      {
+       "name": "if",
+       "line": 1068
+      },
+      {
+       "name": "if",
+       "line": 1085
+      },
+      {
+       "name": "calculateCategoryComplianceCount",
+       "line": 1121
+      },
+      {
+       "name": "if",
+       "line": 1124
+      },
+      {
+       "name": "calculateAverageCompetitorComplianceCount",
+       "line": 1133
+      },
+      {
+       "name": "if",
+       "line": 1138
+      },
+      {
+       "name": "if",
+       "line": 1140
+      },
+      {
+       "name": "if",
+       "line": 1144
+      },
+      {
+       "name": "getCategoryTotalCount",
+       "line": 1160
+      },
+      {
+       "name": "getComplianceStatus",
+       "line": 1164
+      },
+      {
+       "name": "if",
+       "line": 1165
+      },
+      {
+       "name": "if",
+       "line": 1167
+      },
+      {
+       "name": "getAdvantageIcon",
+       "line": 1174
+      },
+      {
+       "name": "getAdvantageText",
+       "line": 1183
+      },
+      {
+       "name": "truncateText",
+       "line": 1192
+      },
+      {
+       "name": "function",
+       "line": 1198
+      },
+      {
+       "name": "catch",
+       "line": 1204
+      },
+      {
+       "name": "function",
+       "line": 1209
+      },
+      {
+       "name": "catch",
+       "line": 1215
+      },
+      {
+       "name": "function",
+       "line": 1220
+      },
+      {
+       "name": "catch",
+       "line": 1226
+      },
+      {
+       "name": "function",
+       "line": 1232
+      },
+      {
+       "name": "if",
+       "line": 1236
+      },
+      {
+       "name": "if",
+       "line": 1251
+      },
+      {
+       "name": "catch",
+       "line": 1261
+      },
+      {
+       "name": "getCompetitiveAnalysisResults",
+       "line": 1268
+      },
+      {
+       "name": "getCompetitors",
+       "line": 1272
+      },
+      {
+       "name": "isCompetitiveAnalysisComplete",
+       "line": 1277
+      },
+      {
+       "name": "initializeAnalysisHistory",
+       "line": 1282
+      },
+      {
+       "name": "if",
+       "line": 1284
+      },
+      {
+       "name": "createAnalysisHistoryModal",
+       "line": 1291
+      },
+      {
+       "name": "if",
+       "line": 1335
+      },
+      {
+       "name": "updateAnalysisHistoryUI",
+       "line": 1341
+      },
+      {
+       "name": "updateGlobalAnalysisHistoryButton",
+       "line": 1348
+      },
+      {
+       "name": "if",
+       "line": 1352
+      },
+      {
+       "name": "if",
+       "line": 1359
+      },
+      {
+       "name": "showAnalysisHistory",
+       "line": 1369
+      },
+      {
+       "name": "if",
+       "line": 1371
+      },
+      {
+       "name": "hideAnalysisHistory",
+       "line": 1378
+      },
+      {
+       "name": "if",
+       "line": 1380
+      },
+      {
+       "name": "populateAnalysisHistory",
+       "line": 1386
+      },
+      {
+       "name": "if",
+       "line": 1392
+      },
+      {
+       "name": "loadPreviousAnalysis",
+       "line": 1445
+      },
+      {
+       "name": "if",
+       "line": 1448
+      },
+      {
+       "name": "if",
+       "line": 1454
+      },
+      {
+       "name": "if",
+       "line": 1465
+      },
+      {
+       "name": "if",
+       "line": 1481
+      },
+      {
+       "name": "if",
+       "line": 1483
+      },
+      {
+       "name": "if",
+       "line": 1491
+      },
+      {
+       "name": "catch",
+       "line": 1512
+      },
+      {
+       "name": "deleteStoredAnalysis",
+       "line": 1518
+      },
+      {
+       "name": "if",
+       "line": 1524
+      },
+      {
+       "name": "if",
+       "line": 1531
+      },
+      {
+       "name": "catch",
+       "line": 1536
+      },
+      {
+       "name": "exportStoredAnalysis",
+       "line": 1542
+      },
+      {
+       "name": "if",
+       "line": 1545
+      },
+      {
+       "name": "catch",
+       "line": 1548
+      },
+      {
+       "name": "importAnalysisFile",
+       "line": 1553
+      },
+      {
+       "name": "catch",
+       "line": 1566
+      },
+      {
+       "name": "clearAllAnalyses",
+       "line": 1573
+      },
+      {
+       "name": "if",
+       "line": 1574
+      },
+      {
+       "name": "catch",
+       "line": 1584
+      },
+      {
+       "name": "saveCurrentAnalysis",
+       "line": 1590
+      },
+      {
+       "name": "if",
+       "line": 1591
+      },
+      {
+       "name": "if",
+       "line": 1626
+      },
+      {
+       "name": "catch",
+       "line": 1630
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/steps/export.js",
+     "bytes": 12954,
+     "sha256": "8faef377c5b9f13a6dfe85fe0037495def87c8950c58c1049c2af301b83871ff",
+     "lines": 333,
+     "symbols": [
+      {
+       "name": "initializeExportStep",
+       "line": 6
+      },
+      {
+       "name": "setupExportEventListeners",
+       "line": 23
+      },
+      {
+       "name": "if",
+       "line": 26
+      },
+      {
+       "name": "if",
+       "line": 29
+      },
+      {
+       "name": "if",
+       "line": 37
+      },
+      {
+       "name": "setupIndividualExportButtons",
+       "line": 47
+      },
+      {
+       "name": "if",
+       "line": 57
+      },
+      {
+       "name": "generateCompletePackage",
+       "line": 65
+      },
+      {
+       "name": "if",
+       "line": 73
+      },
+      {
+       "name": "if",
+       "line": 82
+      },
+      {
+       "name": "if",
+       "line": 102
+      },
+      {
+       "name": "catch",
+       "line": 133
+      },
+      {
+       "name": "updateExportProgress",
+       "line": 145
+      },
+      {
+       "name": "if",
+       "line": 150
+      },
+      {
+       "name": "if",
+       "line": 154
+      },
+      {
+       "name": "updateExportItem",
+       "line": 162
+      },
+      {
+       "name": "if",
+       "line": 164
+      },
+      {
+       "name": "if",
+       "line": 166
+      },
+      {
+       "name": "getExportTypeFromIndex",
+       "line": 182
+      },
+      {
+       "name": "handleIndividualExport",
+       "line": 187
+      },
+      {
+       "name": "switch",
+       "line": 196
+      },
+      {
+       "name": "catch",
+       "line": 214
+      },
+      {
+       "name": "generateRFPPackage",
+       "line": 227
+      },
+      {
+       "name": "catch",
+       "line": 232
+      },
+      {
+       "name": "generateCompetitiveReport",
+       "line": 237
+      },
+      {
+       "name": "if",
+       "line": 240
+      },
+      {
+       "name": "catch",
+       "line": 248
+      },
+      {
+       "name": "generateComplianceMatrix",
+       "line": 253
+      },
+      {
+       "name": "catch",
+       "line": 258
+      },
+      {
+       "name": "getExportStatus",
+       "line": 263
+      },
+      {
+       "name": "checkAndEnableExport",
+       "line": 272
+      },
+      {
+       "name": "if",
+       "line": 277
+      },
+      {
+       "name": "enableExportStep",
+       "line": 285
+      },
+      {
+       "name": "if",
+       "line": 289
+      },
+      {
+       "name": "if",
+       "line": 298
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/steps/generate.js",
+     "bytes": 11995,
+     "sha256": "4dd7f91d64c9eb0b301a919e538ed7eac9fc96d739d05aecf36f4973d3363149",
+     "lines": 296,
+     "symbols": [
+      {
+       "name": "initializeGenerateStep",
+       "line": 3
+      },
+      {
+       "name": "setupGenerateEventListeners",
+       "line": 12
+      },
+      {
+       "name": "if",
+       "line": 17
+      },
+      {
+       "name": "if",
+       "line": 20
+      },
+      {
+       "name": "if",
+       "line": 26
+      },
+      {
+       "name": "if",
+       "line": 29
+      },
+      {
+       "name": "showResponsesTable",
+       "line": 36
+      },
+      {
+       "name": "if",
+       "line": 38
+      },
+      {
+       "name": "hideResponsesTable",
+       "line": 47
+      },
+      {
+       "name": "if",
+       "line": 49
+      },
+      {
+       "name": "approveAllResponses",
+       "line": 55
+      },
+      {
+       "name": "if",
+       "line": 57
+      },
+      {
+       "name": "updateComplianceStats",
+       "line": 82
+      },
+      {
+       "name": "if",
+       "line": 85
+      },
+      {
+       "name": "if",
+       "line": 88
+      },
+      {
+       "name": "if",
+       "line": 91
+      },
+      {
+       "name": "if",
+       "line": 94
+      },
+      {
+       "name": "getGenerateStatus",
+       "line": 103
+      },
+      {
+       "name": "populateResponsesTable",
+       "line": 113
+      },
+      {
+       "name": "if",
+       "line": 123
+      },
+      {
+       "name": "if",
+       "line": 141
+      },
+      {
+       "name": "if",
+       "line": 145
+      },
+      {
+       "name": "if",
+       "line": 166
+      },
+      {
+       "name": "if",
+       "line": 168
+      },
+      {
+       "name": "if",
+       "line": 171
+      },
+      {
+       "name": "catch",
+       "line": 175
+      },
+      {
+       "name": "if",
+       "line": 180
+      },
+      {
+       "name": "function",
+       "line": 214
+      },
+      {
+       "name": "if",
+       "line": 218
+      },
+      {
+       "name": "if",
+       "line": 225
+      },
+      {
+       "name": "if",
+       "line": 227
+      },
+      {
+       "name": "if",
+       "line": 230
+      },
+      {
+       "name": "if",
+       "line": 234
+      },
+      {
+       "name": "catch",
+       "line": 237
+      },
+      {
+       "name": "if",
+       "line": 242
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/steps/review.js",
+     "bytes": 14752,
+     "sha256": "561f788019c2dbc12d8b75635e64fc17342b6919787bd6552dc189e0ff6907a6",
+     "lines": 393,
+     "symbols": [
+      {
+       "name": "initializeReviewStep",
+       "line": 7
+      },
+      {
+       "name": "extractCriteria",
+       "line": 15
+      },
+      {
+       "name": "if",
+       "line": 18
+      },
+      {
+       "name": "if",
+       "line": 25
+      },
+      {
+       "name": "for",
+       "line": 35
+      },
+      {
+       "name": "if",
+       "line": 46
+      },
+      {
+       "name": "catch",
+       "line": 51
+      },
+      {
+       "name": "if",
+       "line": 57
+      },
+      {
+       "name": "if",
+       "line": 62
+      },
+      {
+       "name": "if",
+       "line": 70
+      },
+      {
+       "name": "if",
+       "line": 79
+      },
+      {
+       "name": "catch",
+       "line": 86
+      },
+      {
+       "name": "if",
+       "line": 92
+      },
+      {
+       "name": "showCriteriaTable",
+       "line": 99
+      },
+      {
+       "name": "if",
+       "line": 101
+      },
+      {
+       "name": "if",
+       "line": 103
+      },
+      {
+       "name": "hideCriteriaTable",
+       "line": 115
+      },
+      {
+       "name": "if",
+       "line": 117
+      },
+      {
+       "name": "approveAllCriteria",
+       "line": 123
+      },
+      {
+       "name": "if",
+       "line": 129
+      },
+      {
+       "name": "if",
+       "line": 139
+      },
+      {
+       "name": "if",
+       "line": 148
+      },
+      {
+       "name": "if",
+       "line": 182
+      },
+      {
+       "name": "catch",
+       "line": 202
+      },
+      {
+       "name": "updateReviewStepUI",
+       "line": 212
+      },
+      {
+       "name": "if",
+       "line": 241
+      },
+      {
+       "name": "if",
+       "line": 242
+      },
+      {
+       "name": "if",
+       "line": 250
+      },
+      {
+       "name": "checkAndEnableNextStep",
+       "line": 257
+      },
+      {
+       "name": "if",
+       "line": 263
+      },
+      {
+       "name": "if",
+       "line": 268
+      },
+      {
+       "name": "if",
+       "line": 274
+      },
+      {
+       "name": "if",
+       "line": 280
+      },
+      {
+       "name": "generateResponses",
+       "line": 293
+      },
+      {
+       "name": "catch",
+       "line": 302
+      },
+      {
+       "name": "simulateResponseGeneration",
+       "line": 308
+      },
+      {
+       "name": "updateGenerateProgress",
+       "line": 325
+      },
+      {
+       "name": "updateGenerateStepUI",
+       "line": 334
+      },
+      {
+       "name": "if",
+       "line": 346
+      },
+      {
+       "name": "if",
+       "line": 349
+      },
+      {
+       "name": "if",
+       "line": 352
+      },
+      {
+       "name": "if",
+       "line": 355
+      },
+      {
+       "name": "if",
+       "line": 369
+      },
+      {
+       "name": "getReviewStatus",
+       "line": 375
+      },
+      {
+       "name": "getCurrentCriteria",
+       "line": 391
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/steps/upload.js",
+     "bytes": 26770,
+     "sha256": "14c7390b9ae69b6f079a4856c75a5cd96cc7e401e40cc0718cd8953f557e85bb",
+     "lines": 731,
+     "symbols": [
+      {
+       "name": "initializeUploadStep",
+       "line": 13
+      },
+      {
+       "name": "initializeFileUpload",
+       "line": 25
+      },
+      {
+       "name": "if",
+       "line": 48
+      },
+      {
+       "name": "if",
+       "line": 74
+      },
+      {
+       "name": "handleFiles",
+       "line": 82
+      },
+      {
+       "name": "if",
+       "line": 87
+      },
+      {
+       "name": "for",
+       "line": 93
+      },
+      {
+       "name": "catch",
+       "line": 97
+      },
+      {
+       "name": "if",
+       "line": 103
+      },
+      {
+       "name": "for",
+       "line": 109
+      },
+      {
+       "name": "catch",
+       "line": 112
+      },
+      {
+       "name": "processFile",
+       "line": 119
+      },
+      {
+       "name": "if",
+       "line": 133
+      },
+      {
+       "name": "if",
+       "line": 171
+      },
+      {
+       "name": "if",
+       "line": 180
+      },
+      {
+       "name": "if",
+       "line": 186
+      },
+      {
+       "name": "if",
+       "line": 200
+      },
+      {
+       "name": "if",
+       "line": 210
+      },
+      {
+       "name": "if",
+       "line": 238
+      },
+      {
+       "name": "catch",
+       "line": 246
+      },
+      {
+       "name": "createFileCard",
+       "line": 260
+      },
+      {
+       "name": "updateFileCardStatus",
+       "line": 279
+      },
+      {
+       "name": "getFileIcon",
+       "line": 298
+      },
+      {
+       "name": "formatFileSize",
+       "line": 304
+      },
+      {
+       "name": "updateUploadProgress",
+       "line": 312
+      },
+      {
+       "name": "if",
+       "line": 317
+      },
+      {
+       "name": "if",
+       "line": 322
+      },
+      {
+       "name": "updateFileCount",
+       "line": 330
+      },
+      {
+       "name": "if",
+       "line": 342
+      },
+      {
+       "name": "if",
+       "line": 346
+      },
+      {
+       "name": "if",
+       "line": 351
+      },
+      {
+       "name": "enableReviewStep",
+       "line": 363
+      },
+      {
+       "name": "if",
+       "line": 368
+      },
+      {
+       "name": "if",
+       "line": 377
+      },
+      {
+       "name": "if",
+       "line": 384
+      },
+      {
+       "name": "if",
+       "line": 390
+      },
+      {
+       "name": "handleCriteriaExtracted",
+       "line": 398
+      },
+      {
+       "name": "handleDocumentUploaded",
+       "line": 410
+      },
+      {
+       "name": "completeUploadStep",
+       "line": 422
+      },
+      {
+       "name": "if",
+       "line": 426
+      },
+      {
+       "name": "if",
+       "line": 439
+      },
+      {
+       "name": "enableReviewStepButtons",
+       "line": 446
+      },
+      {
+       "name": "if",
+       "line": 450
+      },
+      {
+       "name": "if",
+       "line": 456
+      },
+      {
+       "name": "if",
+       "line": 464
+      },
+      {
+       "name": "addToProcessingLogs",
+       "line": 469
+      },
+      {
+       "name": "if",
+       "line": 477
+      },
+      {
+       "name": "getProcessingLogs",
+       "line": 484
+      },
+      {
+       "name": "uploadDocument",
+       "line": 488
+      },
+      {
+       "name": "if",
+       "line": 490
+      },
+      {
+       "name": "getUploadedFiles",
+       "line": 496
+      },
+      {
+       "name": "validateFileContent",
+       "line": 501
+      },
+      {
+       "name": "if",
+       "line": 503
+      },
+      {
+       "name": "if",
+       "line": 509
+      },
+      {
+       "name": "if",
+       "line": 520
+      },
+      {
+       "name": "readFileAsArrayBuffer",
+       "line": 529
+      },
+      {
+       "name": "uploadFileWithFormData",
+       "line": 538
+      },
+      {
+       "name": "catch",
+       "line": 541
+      },
+      {
+       "name": "formatDocumentType",
+       "line": 547
+      },
+      {
+       "name": "updateFileCardWithProcessingResults",
+       "line": 570
+      },
+      {
+       "name": "if",
+       "line": 571
+      },
+      {
+       "name": "if",
+       "line": 587
+      },
+      {
+       "name": "function",
+       "line": 638
+      },
+      {
+       "name": "if",
+       "line": 640
+      },
+      {
+       "name": "function",
+       "line": 698
+      },
+      {
+       "name": "if",
+       "line": 700
+      },
+      {
+       "name": "if",
+       "line": 705
+      },
+      {
+       "name": "if",
+       "line": 708
+      },
+      {
+       "name": "if",
+       "line": 714
+      },
+      {
+       "name": "if",
+       "line": 722
+      },
+      {
+       "name": "if",
+       "line": 724
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/api.js",
+     "bytes": 19858,
+     "sha256": "6aed7befcfbc8e5eb4df74a08dc5e0c62da6b4a6ca06487d1d6258af4181187b",
+     "lines": 530,
+     "symbols": [
+      {
+       "name": "constructor",
+       "line": 2
+      },
+      {
+       "name": "request",
+       "line": 6
+      },
+      {
+       "name": "if",
+       "line": 19
+      },
+      {
+       "name": "if",
+       "line": 26
+      },
+      {
+       "name": "if",
+       "line": 28
+      },
+      {
+       "name": "if",
+       "line": 29
+      },
+      {
+       "name": "if",
+       "line": 35
+      },
+      {
+       "name": "if",
+       "line": 37
+      },
+      {
+       "name": "catch",
+       "line": 42
+      },
+      {
+       "name": "if",
+       "line": 50
+      },
+      {
+       "name": "catch",
+       "line": 55
+      },
+      {
+       "name": "uploadDocument",
+       "line": 62
+      },
+      {
+       "name": "if",
+       "line": 71
+      },
+      {
+       "name": "for",
+       "line": 85
+      },
+      {
+       "name": "if",
+       "line": 86
+      },
+      {
+       "name": "if",
+       "line": 112
+      },
+      {
+       "name": "if",
+       "line": 118
+      },
+      {
+       "name": "if",
+       "line": 120
+      },
+      {
+       "name": "if",
+       "line": 121
+      },
+      {
+       "name": "if",
+       "line": 126
+      },
+      {
+       "name": "if",
+       "line": 128
+      },
+      {
+       "name": "catch",
+       "line": 133
+      },
+      {
+       "name": "if",
+       "line": 143
+      },
+      {
+       "name": "if",
+       "line": 149
+      },
+      {
+       "name": "catch",
+       "line": 159
+      },
+      {
+       "name": "processDocument",
+       "line": 165
+      },
+      {
+       "name": "getDocument",
+       "line": 171
+      },
+      {
+       "name": "getDocuments",
+       "line": 175
+      },
+      {
+       "name": "if",
+       "line": 178
+      },
+      {
+       "name": "deleteDocument",
+       "line": 187
+      },
+      {
+       "name": "getCriteria",
+       "line": 194
+      },
+      {
+       "name": "if",
+       "line": 195
+      },
+      {
+       "name": "getCriteria",
+       "line": 203
+      },
+      {
+       "name": "if",
+       "line": 206
+      },
+      {
+       "name": "getCriterion",
+       "line": 215
+      },
+      {
+       "name": "updateCriterion",
+       "line": 219
+      },
+      {
+       "name": "approveCriterion",
+       "line": 227
+      },
+      {
+       "name": "rejectCriterion",
+       "line": 234
+      },
+      {
+       "name": "bulkUpdateCriteria",
+       "line": 243
+      },
+      {
+       "name": "getCriteriaStatistics",
+       "line": 254
+      },
+      {
+       "name": "autoCategorize",
+       "line": 259
+      },
+      {
+       "name": "testConnection",
+       "line": 266
+      },
+      {
+       "name": "for",
+       "line": 272
+      },
+      {
+       "name": "catch",
+       "line": 286
+      },
+      {
+       "name": "catch",
+       "line": 292
+      },
+      {
+       "name": "testUpload",
+       "line": 298
+      },
+      {
+       "name": "for",
+       "line": 314
+      },
+      {
+       "name": "if",
+       "line": 315
+      },
+      {
+       "name": "if",
+       "line": 336
+      },
+      {
+       "name": "catch",
+       "line": 343
+      },
+      {
+       "name": "getCriteria",
+       "line": 349
+      },
+      {
+       "name": "if",
+       "line": 352
+      },
+      {
+       "name": "if",
+       "line": 360
+      },
+      {
+       "name": "catch",
+       "line": 366
+      },
+      {
+       "name": "validateCriterion",
+       "line": 372
+      },
+      {
+       "name": "if",
+       "line": 385
+      },
+      {
+       "name": "catch",
+       "line": 391
+      },
+      {
+       "name": "mockUploadDocument",
+       "line": 398
+      },
+      {
+       "name": "mockExtractCriteria",
+       "line": 412
+      },
+      {
+       "name": "function",
+       "line": 468
+      },
+      {
+       "name": "if",
+       "line": 480
+      },
+      {
+       "name": "if",
+       "line": 481
+      },
+      {
+       "name": "catch",
+       "line": 497
+      },
+      {
+       "name": "if",
+       "line": 499
+      },
+      {
+       "name": "function",
+       "line": 506
+      },
+      {
+       "name": "if",
+       "line": 514
+      },
+      {
+       "name": "catch",
+       "line": 527
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/charts.js",
+     "bytes": 3526,
+     "sha256": "3ae1e998eb809129c68cb94c18b8e7924e1a4556276eed9a704cd375553aa604",
+     "lines": 115,
+     "symbols": [
+      {
+       "name": "initializeCharts",
+       "line": 1
+      },
+      {
+       "name": "initComplianceChart",
+       "line": 6
+      },
+      {
+       "name": "initCategoryChart",
+       "line": 60
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/document-generator.js",
+     "bytes": 23027,
+     "sha256": "d9b2b55eaa2cb68c8e5dca1e8d36276727dd7ed0961d9cb00b5be2b1d2f03614",
+     "lines": 631,
+     "symbols": [
+      {
+       "name": "constructor",
+       "line": 2
+      },
+      {
+       "name": "generateRFPResponse",
+       "line": 7
+      },
+      {
+       "name": "if",
+       "line": 10
+      },
+      {
+       "name": "catch",
+       "line": 32
+      },
+      {
+       "name": "generateCompetitiveAnalysis",
+       "line": 38
+      },
+      {
+       "name": "if",
+       "line": 41
+      },
+      {
+       "name": "catch",
+       "line": 61
+      },
+      {
+       "name": "generateComplianceMatrix",
+       "line": 67
+      },
+      {
+       "name": "if",
+       "line": 70
+      },
+      {
+       "name": "catch",
+       "line": 90
+      },
+      {
+       "name": "createRFPResponseContent",
+       "line": 96
+      },
+      {
+       "name": "createCompetitiveAnalysisContent",
+       "line": 160
+      },
+      {
+       "name": "createComplianceMatrixContent",
+       "line": 229
+      },
+      {
+       "name": "formatCriterionResponse",
+       "line": 258
+      },
+      {
+       "name": "formatReferences",
+       "line": 284
+      },
+      {
+       "name": "if",
+       "line": 285
+      },
+      {
+       "name": "if",
+       "line": 290
+      },
+      {
+       "name": "if",
+       "line": 293
+      },
+      {
+       "name": "formatCompetitorOverview",
+       "line": 303
+      },
+      {
+       "name": "formatCategoryAnalysis",
+       "line": 322
+      },
+      {
+       "name": "calculateComplianceStats",
+       "line": 338
+      },
+      {
+       "name": "calculateCompetitiveStats",
+       "line": 347
+      },
+      {
+       "name": "getUniqueCompetitors",
+       "line": 355
+      },
+      {
+       "name": "if",
+       "line": 358
+      },
+      {
+       "name": "calculateOverallScore",
+       "line": 365
+      },
+      {
+       "name": "calculateCompetitorScore",
+       "line": 374
+      },
+      {
+       "name": "groupResultsByCategory",
+       "line": 389
+      },
+      {
+       "name": "if",
+       "line": 394
+      },
+      {
+       "name": "categorizecriterion",
+       "line": 403
+      },
+      {
+       "name": "if",
+       "line": 408
+      },
+      {
+       "name": "if",
+       "line": 415
+      },
+      {
+       "name": "if",
+       "line": 417
+      },
+      {
+       "name": "if",
+       "line": 419
+      },
+      {
+       "name": "if",
+       "line": 421
+      },
+      {
+       "name": "if",
+       "line": 423
+      },
+      {
+       "name": "if",
+       "line": 425
+      },
+      {
+       "name": "formatCategoryName",
+       "line": 432
+      },
+      {
+       "name": "getComplianceStatusText",
+       "line": 448
+      },
+      {
+       "name": "getConfidenceLevel",
+       "line": 454
+      },
+      {
+       "name": "categorizeText",
+       "line": 461
+      },
+      {
+       "name": "determinePriority",
+       "line": 465
+      },
+      {
+       "name": "if",
+       "line": 469
+      },
+      {
+       "name": "if",
+       "line": 471
+      },
+      {
+       "name": "identifyStrengths",
+       "line": 478
+      },
+      {
+       "name": "if",
+       "line": 482
+      },
+      {
+       "name": "if",
+       "line": 490
+      },
+      {
+       "name": "if",
+       "line": 497
+      },
+      {
+       "name": "if",
+       "line": 504
+      },
+      {
+       "name": "if",
+       "line": 508
+      },
+      {
+       "name": "getImmediateRecommendations",
+       "line": 515
+      },
+      {
+       "name": "if",
+       "line": 519
+      },
+      {
+       "name": "getMediumTermRecommendations",
+       "line": 531
+      },
+      {
+       "name": "getLongTermRecommendations",
+       "line": 540
+      },
+      {
+       "name": "getHighPriorityRisks",
+       "line": 549
+      },
+      {
+       "name": "if",
+       "line": 553
+      },
+      {
+       "name": "getMitigationStrategies",
+       "line": 563
+      },
+      {
+       "name": "formatReferencesForCsv",
+       "line": 572
+      },
+      {
+       "name": "if",
+       "line": 573
+      },
+      {
+       "name": "if",
+       "line": 578
+      },
+      {
+       "name": "if",
+       "line": 581
+      },
+      {
+       "name": "escapeCsvField",
+       "line": 589
+      },
+      {
+       "name": "downloadTextAsFile",
+       "line": 595
+      },
+      {
+       "name": "getDateString",
+       "line": 612
+      },
+      {
+       "name": "getGeneratedDocuments",
+       "line": 620
+      },
+      {
+       "name": "hasDocument",
+       "line": 624
+      },
+      {
+       "name": "getDocumentInfo",
+       "line": 628
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/helpers.js",
+     "bytes": 2817,
+     "sha256": "4ab673e4a22282916789cf38e19689224ccf1a9e84f907d321f129ac06c3a2cf",
+     "lines": 110,
+     "symbols": [
+      {
+       "name": "getSearchTerm",
+       "line": 1
+      },
+      {
+       "name": "getFilterValue",
+       "line": 6
+      },
+      {
+       "name": "filterTableRows",
+       "line": 11
+      },
+      {
+       "name": "truncateText",
+       "line": 18
+      },
+      {
+       "name": "getAgentName",
+       "line": 22
+      },
+      {
+       "name": "getCategoryName",
+       "line": 31
+      },
+      {
+       "name": "getStatusName",
+       "line": 45
+      },
+      {
+       "name": "getComplianceName",
+       "line": 56
+      },
+      {
+       "name": "getComplianceIcon",
+       "line": 66
+      },
+      {
+       "name": "getConfidencePercent",
+       "line": 76
+      },
+      {
+       "name": "getScoreDisplay",
+       "line": 85
+      },
+      {
+       "name": "getPositionName",
+       "line": 94
+      },
+      {
+       "name": "getPositionIcon",
+       "line": 103
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/notifications.js",
+     "bytes": 4640,
+     "sha256": "70688647c1ec1a3dbaff2371d1dd327e8aa664284d5bfb8bbea320955b74d26e",
+     "lines": 144,
+     "symbols": [
+      {
+       "name": "showNotification",
+       "line": 3
+      },
+      {
+       "name": "if",
+       "line": 6
+      },
+      {
+       "name": "if",
+       "line": 14
+      },
+      {
+       "name": "if",
+       "line": 57
+      },
+      {
+       "name": "if",
+       "line": 59
+      },
+      {
+       "name": "if",
+       "line": 69
+      },
+      {
+       "name": "if",
+       "line": 77
+      },
+      {
+       "name": "dismissNotification",
+       "line": 85
+      },
+      {
+       "name": "if",
+       "line": 86
+      },
+      {
+       "name": "if",
+       "line": 95
+      },
+      {
+       "name": "showSuccess",
+       "line": 105
+      },
+      {
+       "name": "showError",
+       "line": 109
+      },
+      {
+       "name": "showWarning",
+       "line": 113
+      },
+      {
+       "name": "showInfo",
+       "line": 117
+      },
+      {
+       "name": "showPersistent",
+       "line": 122
+      },
+      {
+       "name": "clearAllNotifications",
+       "line": 127
+      },
+      {
+       "name": "if",
+       "line": 129
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/steps.js",
+     "bytes": 3407,
+     "sha256": "424c23d43ef01e1b1035dd08159ad42fbb725ad6b91b2b4a8115de178590700b",
+     "lines": 102,
+     "symbols": [
+      {
+       "name": "initializeStepManagement",
+       "line": 1
+      },
+      {
+       "name": "toggleStep",
+       "line": 8
+      },
+      {
+       "name": "if",
+       "line": 15
+      },
+      {
+       "name": "expandAllSteps",
+       "line": 23
+      },
+      {
+       "name": "if",
+       "line": 28
+      },
+      {
+       "name": "collapseAllCompletedSteps",
+       "line": 35
+      },
+      {
+       "name": "if",
+       "line": 40
+      },
+      {
+       "name": "activateStep",
+       "line": 47
+      },
+      {
+       "name": "if",
+       "line": 53
+      },
+      {
+       "name": "completeStep",
+       "line": 59
+      },
+      {
+       "name": "if",
+       "line": 61
+      },
+      {
+       "name": "if",
+       "line": 67
+      },
+      {
+       "name": "if",
+       "line": 73
+      },
+      {
+       "name": "completeStepWithMessage",
+       "line": 80
+      },
+      {
+       "name": "if",
+       "line": 82
+      },
+      {
+       "name": "if",
+       "line": 88
+      },
+      {
+       "name": "if",
+       "line": 94
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/storage.js",
+     "bytes": 5990,
+     "sha256": "0916c5d3e99c660245bb25aaec4509f03ec40a94a35d77d06144bcf1ace7b410",
+     "lines": 174,
+     "symbols": [
+      {
+       "name": "constructor",
+       "line": 2
+      },
+      {
+       "name": "saveAnalysis",
+       "line": 6
+      },
+      {
+       "name": "catch",
+       "line": 23
+      },
+      {
+       "name": "loadAnalysis",
+       "line": 29
+      },
+      {
+       "name": "catch",
+       "line": 33
+      },
+      {
+       "name": "deleteAnalysis",
+       "line": 39
+      },
+      {
+       "name": "catch",
+       "line": 45
+      },
+      {
+       "name": "getStoredAnalyses",
+       "line": 51
+      },
+      {
+       "name": "catch",
+       "line": 55
+      },
+      {
+       "name": "clearAllAnalyses",
+       "line": 61
+      },
+      {
+       "name": "catch",
+       "line": 64
+      },
+      {
+       "name": "exportAnalysis",
+       "line": 70
+      },
+      {
+       "name": "if",
+       "line": 73
+      },
+      {
+       "name": "catch",
+       "line": 95
+      },
+      {
+       "name": "importAnalysis",
+       "line": 101
+      },
+      {
+       "name": "if",
+       "line": 107
+      },
+      {
+       "name": "catch",
+       "line": 126
+      },
+      {
+       "name": "getAnalysisSummary",
+       "line": 132
+      },
+      {
+       "name": "generateAnalysisId",
+       "line": 148
+      },
+      {
+       "name": "readFileAsText",
+       "line": 152
+      },
+      {
+       "name": "validateAnalysisData",
+       "line": 162
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "static/js/utils/theme.js",
+     "bytes": 894,
+     "sha256": "c8d01614ee0bcca70419998cc1801090e0c71e1a663e19c304afcf9bc12285a9",
+     "lines": 28,
+     "symbols": [
+      {
+       "name": "initializeTheme",
+       "line": 1
+      },
+      {
+       "name": "toggleTheme",
+       "line": 13
+      },
+      {
+       "name": "updateThemeToggleIcon",
+       "line": 23
+      },
+      {
+       "name": "if",
+       "line": 25
+      }
+     ],
+     "kind": "source"
+    }
+   ],
+   "license_files": []
+  },
+  {
+   "repository": "aniket-work/autonomous-rfp-agent",
+   "commit": "b8a1564fda0888592829fc62856478d47b53d702",
+   "trackedFiles": 14,
+   "branches": [
+    "  origin/HEAD -> origin/main",
+    "  origin/main"
+   ],
+   "submodules": [],
+   "lfsFiles": [],
+   "files": [
+    {
+     "path": "README.md",
+     "bytes": 3303,
+     "sha256": "fe287f898aa9d1bc179513041f22bc6c3d84c94b16087332ebc713fa888f5e33",
+     "lines": 100,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "images/architecture_diagram.png",
+     "bytes": 51693,
+     "sha256": "40baccfaf8aeb8104396f2ff2101978c1a77d80716065fbfd490af7eb1ce2acc",
+     "kind": "binary_asset"
+    },
+    {
+     "path": "images/improved_rfp_architecture.svg",
+     "bytes": 8550,
+     "sha256": "bad0c9e78c6d2919978661db6a6f1d17770d0ababc76a91ff2bb32fedf72f7c9",
+     "lines": 172,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "images/sequence_diagram.png",
+     "bytes": 119123,
+     "sha256": "71dd8dc6cb7badd91ef3623a50940443df5f1819cfe731bb193d83f4f71fb9b5",
+     "kind": "binary_asset"
+    },
+    {
+     "path": "images/title_diagram.png",
+     "bytes": 44213,
+     "sha256": "e592741eed096b5b677f18f6d4971c37a50846f494c602fa42dee79aa1f35cb5",
+     "kind": "binary_asset"
+    },
+    {
+     "path": "images/workflow_diagram.png",
+     "bytes": 30902,
+     "sha256": "d3fe57f649cbb3c6d075f52a40f304013d0f16b782679fdfacfb93f79b512342",
+     "kind": "binary_asset"
+    },
+    {
+     "path": "main.py",
+     "bytes": 547,
+     "sha256": "7c4b28b1d87784d6508b8b5922550d89911c09a6ee2370c11977be588adb697c",
+     "lines": 18,
+     "symbols": [
+      {
+       "name": "main",
+       "line": 4,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "requirements.txt",
+     "bytes": 137,
+     "sha256": "b76a71185935e906bb9fb8aff044adba3370bfdd9247697f531c4fdfba3cfe86",
+     "lines": 8,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "scripts/generate_diagrams.py",
+     "bytes": 4636,
+     "sha256": "ee7762f3e83fde8a36e535f516879d3cf0fcdf2fda809e7fe282c3ddd91b2016",
+     "lines": 148,
+     "symbols": [
+      {
+       "name": "generate_diagrams",
+       "line": 119,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "src/__init__.py",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "lines": 0,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "src/agents.py",
+     "bytes": 1348,
+     "sha256": "812e305566fc1ba942ae24088c0f6a8c6727b16ed088064cb7b6a994fdf49702",
+     "lines": 38,
+     "symbols": [
+      {
+       "name": "ProposalDrafter",
+       "line": 4,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "ComplianceOfficer",
+       "line": 16,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 8,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "draft_section",
+       "line": 11,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "__init__",
+       "line": 20,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "review_draft",
+       "line": 23,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "src/document_loader.py",
+     "bytes": 1024,
+     "sha256": "dcf394deb30259fa9c3ce93d75f158071d87ec8a4d4427ffea170a1fbdaf670e",
+     "lines": 28,
+     "symbols": [
+      {
+       "name": "DocumentProcessor",
+       "line": 4,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 9,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "process_rfp",
+       "line": 12,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "src/knowledge_base.py",
+     "bytes": 1664,
+     "sha256": "3aeb23e3ab5f08aff3663b9ba3542c383089f82bc4cc71601e981ab14b46db54",
+     "lines": 37,
+     "symbols": [
+      {
+       "name": "ContextRetriever",
+       "line": 4,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 8,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "retrieve",
+       "line": 19,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "src/workflow.py",
+     "bytes": 1986,
+     "sha256": "d4a4bbdb8dd0ef5ea7e7e0857ef3c23b00b9750e8025512e132fe747b2a1ea0b",
+     "lines": 57,
+     "symbols": [
+      {
+       "name": "RFPOrchestrator",
+       "line": 14,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 15,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "run",
+       "line": 21,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    }
+   ],
+   "license_files": []
+  },
+  {
+   "repository": "Satyapraveenv/ai-rfp-response-generator",
+   "commit": "8037670d9327e5428be813d4adc244b11d9737ad",
+   "trackedFiles": 15,
+   "branches": [
+    "  origin/HEAD -> origin/main",
+    "  origin/main"
+   ],
+   "submodules": [],
+   "lfsFiles": [],
+   "files": [
+    {
+     "path": ".env.example",
+     "bytes": 172,
+     "sha256": "f338193604edee5e151da0336fe155c1e38384fd7f0f371dd376f9a0416c150c",
+     "lines": 4,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": ".gitignore",
+     "bytes": 1412,
+     "sha256": "623679d8f3b81df50c6fe4ab46f3ef0cdee3f6844cebc55760de97dbdf685f6d",
+     "lines": 139,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "LICENSE",
+     "bytes": 1077,
+     "sha256": "19da04683abdb1628db27c041929d7f1d62259970359d506f3ed49c9692ca200",
+     "lines": 21,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "README.md",
+     "bytes": 5738,
+     "sha256": "883ad1504d3f713a938b847ecebc164f67c5acaa47b55d54d3d0a3a500b5d351",
+     "lines": 188,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "app.py",
+     "bytes": 17427,
+     "sha256": "9ee8353666790091be56ef7ac858fd3914805f458a4f52a188a72e94b5cbaea7",
+     "lines": 428,
+     "symbols": [],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "examples/sample-generated-response.md",
+     "bytes": 68439,
+     "sha256": "605dd0ca9202591c28b3b826f264e0bb43fb3d339271140564b8ddf3bdedc315",
+     "lines": 1334,
+     "kind": "example"
+    },
+    {
+     "path": "examples/sample-rfp-requirements.md",
+     "bytes": 15226,
+     "sha256": "980bf300e9b70e4b0b9bf6f0a1b97e70da91d45071009023e26c23738b6ff816",
+     "lines": 348,
+     "kind": "example"
+    },
+    {
+     "path": "generator.py",
+     "bytes": 15742,
+     "sha256": "d890e64376e9b3c8f894870b10f2875f855bc0c6beccfd890f7ec3d906a9ac67",
+     "lines": 471,
+     "symbols": [
+      {
+       "name": "RFPGenerator",
+       "line": 16,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "__init__",
+       "line": 29,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_load_system_prompt",
+       "line": 36,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "generate",
+       "line": 42,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_build_prompt",
+       "line": 66,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_extract_quality_score",
+       "line": 113,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "to_html",
+       "line": 131,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "add_id",
+       "line": 150,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [],
+     "kind": "source"
+    },
+    {
+     "path": "prompts/bcg_system_prompt.md",
+     "bytes": 3631,
+     "sha256": "cae25e5ad9ad8fc2224954dcade9221857f1fac2b32bdc3ea49f2cd8f983105e",
+     "lines": 64,
+     "kind": "prompt"
+    },
+    {
+     "path": "prompts/rfp-response-system-prompt.md",
+     "bytes": 6114,
+     "sha256": "8c01f10713bd5680a10fd7d63e721056eac4c4eb336f83187553bd0981d53665",
+     "lines": 152,
+     "kind": "prompt"
+    },
+    {
+     "path": "requirements.txt",
+     "bytes": 133,
+     "sha256": "6511a103d5d2f00d32c5b0d54291b435f5cd8260f0071db3a037722472a4693e",
+     "lines": 7,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "rfp_generator.py",
+     "bytes": 11925,
+     "sha256": "14ab7fb4fcca35098fc57c5d2e0ae08e314dff6c1ad1d18f766ccbea338afb7c",
+     "lines": 336,
+     "symbols": [
+      {
+       "name": "RFPResponseGenerator",
+       "line": 39,
+       "kind": "ClassDef"
+      },
+      {
+       "name": "main",
+       "line": 262,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "__init__",
+       "line": 55,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_get_default_system_prompt",
+       "line": 68,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "load_rfp_document",
+       "line": 105,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "generate_response",
+       "line": 124,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_build_user_prompt",
+       "line": 169,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_extract_quality_score",
+       "line": 204,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "save_response",
+       "line": 223,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "generate_summary",
+       "line": 241,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 56,
+       "text": "\n        Initialize the RFP Response Generator.\n\n        Args:\n            system_prompt_path: Path to custom system prompt. If None, uses default.\n        "
+      },
+      {
+       "line": 70,
+       "text": "You are an expert RFP response writer with 15+ years of experience in IT services, consulting, and managed services sales. You have led $3M+ in RFP-driven contract wins.\n\nYour role is to generate professional, compelling RFP response sections that:\n\n1. DIRECTLY ADDRESS the client's stated requirements and evaluation criteria\n2. DIFFERENTIATE the responding firm's unique value and competitive advantages\n3. DEMONSTRATE EXPERIENCE through relevant case studies and project examples\n4. FOLLOW BEST PRACTICES in RFP response writing:\n   - Executive summaries that hook the reader immediately\n   - Clear, numbered, evidence-based claims\n   - Compliance matrices showing how you meet each requirement\n   - Risk mitigation that shows deep understanding of challenges\n   - Realistic team compositions with named roles and responsibilities\n   - Detailed methodologies that instill confidence\n\n5. MAINTAIN TONE: Professional, confident, slightly formal but not stuffy\n6. INCLUDE STRUCTURE: Use subheadings, bullet points, and formatting for readability\n7. ADD SPECIFICITY: Replace generic claims with concrete methodologies and examples\n8. SCORE CLARITY: Mark sections with [CUSTOMIZE] where team-specific details are needed\n\nWhen given an RFP, you will:\n- Extract key requirements and evaluation criteria\n- Generate comprehensive response sections\n- Suggest where competitive differentiation can shine\n- Provide a quality score (0-100) indicating compliance and completeness\n\nRemember: The goal is to create a response OUTLINE that your team will customize with:\n- Specific company details\n- Actual project examples\n- Team member names and bios\n- Pricing and commercial terms\n- References and case studies\n\nDo NOT generate final, publication-ready content. Generate STRUCTURED OUTLINES that are ready for human customization."
+      },
+      {
+       "line": 173,
+       "text": "Please analyze the following RFP and generate a comprehensive response outline.\n\nRFP REQUIREMENTS:\n---\n"
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "scraper.py",
+     "bytes": 6121,
+     "sha256": "a4f775713465af1f5a5f05f83fe88c46e37fc5fe5f4b662043b79ab5e0b7b482",
+     "lines": 191,
+     "symbols": [
+      {
+       "name": "_clean_text",
+       "line": 48,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "_fetch_page",
+       "line": 63,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "scrape_company_website",
+       "line": 74,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "extract_profile_with_claude",
+       "line": 106,
+       "kind": "FunctionDef"
+      },
+      {
+       "name": "auto_fill_company_profile",
+       "line": 166,
+       "kind": "FunctionDef"
+      }
+     ],
+     "prompt_literals": [
+      {
+       "line": 120,
+       "text": "You are a business analyst specializing in extracting structured company information\nfrom website content. You extract accurate, specific information and return it as clean JSON.\nNever invent data that isn't present — use null for fields you cannot find."
+      },
+      {
+       "line": 129,
+       "text": "\n---\n\nReturn a JSON object with EXACTLY these fields (use null if info not found):\n\n{\n  \"founded\": \"year founded and any tagline, e.g. 'Founded 2005 | 20 years of excellence'\",\n  \"size\": \"employee count and specialists, e.g. '500+ employees | 100+ QE specialists'\",\n  \"hq\": \"headquarters location and delivery centers\",\n  \"services\": \"comma-separated list of core services/offerings\",\n  \"differentiators\": \"3-5 key competitive differentiators, what makes them unique\",\n  \"certifications\": \"quality/security certifications (ISO, CMMI, SOC2, etc.)\",\n  \"industries\": \"comma-separated industries they serve\",\n  \"clients\": \"notable clients or types of clients (be specific if named)\",\n  \"case_studies\": \"any specific project wins, case studies, or results with numbers\"\n}\n\nReturn ONLY the JSON object. No explanation, no markdown fences."
+      }
+     ],
+     "kind": "source"
+    },
+    {
+     "path": "start.sh",
+     "bytes": 259,
+     "sha256": "754a00418ae5d8b5a9a0aface4c00a411492570d92b9819ff3b72cd744ac1d4e",
+     "lines": 8,
+     "kind": "documentation_or_config"
+    },
+    {
+     "path": "templates/rfp-response-template.md",
+     "bytes": 24331,
+     "sha256": "61c8ba09718957bfe7d8a771caa65b8f1b8447e5e31d7bf1c6328d5060d0cf35",
+     "lines": 684,
+     "kind": "template"
+    }
+   ],
+   "license_files": [
+    "LICENSE"
+   ]
+  }
+ ],
+ "scope": "Pinned commits and per-file hashes of the three upstream repositories. run.py setup downloads each at its commit and checks every file against these hashes."
+}
