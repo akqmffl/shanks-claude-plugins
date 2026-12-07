@@ -21,7 +21,7 @@ claude plugin install ppt-maker@shanks-personal --scope user
 claude plugin install rfp-response-checker-plus@shanks-personal --scope user
 ```
 
-비공개 저장소라서 그 PC의 git이 GitHub에 로그인돼 있어야 합니다(`gh auth login`).
+공개 저장소라서 GitHub 로그인은 필요 없습니다. git만 설치돼 있으면 됩니다.
 
 ## 처음 쓸 때 일어나는 일
 
