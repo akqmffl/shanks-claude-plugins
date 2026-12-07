@@ -4,6 +4,7 @@ from datetime import datetime
 import hashlib
 import html
 import json
+import os
 from pathlib import Path
 import re
 import uuid
@@ -93,6 +94,14 @@ def write_docx(path,title,markdown):
     doc.save(path)
 
 
+def korean_font():
+    """Malgun Gothic on Windows, otherwise the Noto Sans KR that run.py setup puts in the runtime folder."""
+    home=Path(os.environ.get('RFP_CHECKER_HOME') or Path.home()/'.claude'/'skill-runtimes'/'rfp-response-checker-plus')
+    for path in (Path('C:/Windows/Fonts/malgun.ttf'),home/'fonts'/'NotoSansKR-Regular.ttf'):
+        if path.is_file(): return path
+    raise ValueError('PDF export needs a Korean font; run "run.py setup" again to install Noto Sans KR')
+
+
 def write_pdf(path,title,markdown):
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
@@ -100,11 +109,7 @@ def write_pdf(path,title,markdown):
     from reportlab.lib.styles import ParagraphStyle
     from reportlab.lib.enums import TA_LEFT
     from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, LongTable, TableStyle
-    font='Helvetica'
-    korean=Path('C:/Windows/Fonts/malgun.ttf')
-    if korean.exists():
-        font='RFP-Malgun'; pdfmetrics.registerFont(TTFont(font,str(korean)))
-    elif re.search('[가-힣]',markdown): raise ValueError('Korean PDF needs a Korean font; configure a local font before exporting')
+    font='RFP-Korean'; pdfmetrics.registerFont(TTFont(font,str(korean_font())))
     style=ParagraphStyle('body',fontName=font,fontSize=9,leading=15,wordWrap='CJK',alignment=TA_LEFT,spaceAfter=7)
     heading=ParagraphStyle('heading',parent=style,fontSize=15,leading=22,spaceBefore=16,keepWithNext=True,textColor=colors.HexColor('#176c69'))
     cell=ParagraphStyle('cell',parent=style,fontSize=7.2,leading=11)

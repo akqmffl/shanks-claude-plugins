@@ -33,7 +33,7 @@ python <스킬 폴더>/scripts/run.py setup
 
 - 설치 위치는 `~/.claude/skill-runtimes/<플러그인 이름>`입니다. 플러그인 폴더에는 아무것도 쓰지 않아서, 플러그인을 갱신해도 실행 환경은 남습니다.
 - `ppt-maker`: Python 패키지, Node 패키지(pptxgenjs, playwright), 헤드리스 Chromium, 상류 저장소 3개. 모두 합쳐 약 250 MB입니다.
-- `rfp-response-checker-plus`: Python 패키지와 상류 저장소 3개. 약 45 MB입니다.
+- `rfp-response-checker-plus`: Python 패키지와 상류 저장소 3개. 약 45 MB입니다. 맑은 고딕이 없는 PC(Mac, Linux)에서는 한글 PDF용 글꼴 Noto Sans KR도 받아 약 120 MB가 됩니다.
 - 상류 저장소는 이 저장소에 들어 있지 않습니다. 설치할 때 각 원본 GitHub에서 고정된 커밋을 내려받고 해시를 확인합니다. 일부 원본에 라이선스 파일이 없어 사본을 다시 배포하지 않기 위해서입니다.
 
 ## 필요한 것

@@ -13,7 +13,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from workbench import execute, Workspace, digest, response_text, validate_state
 from documents import extract, chunks
-from exports import html_document, safe_cell, blocks, write_pdf
+from exports import html_document, safe_cell, blocks, korean_font, write_pdf
 
 RFP='The supplier must encrypt stored customer data with AES-256.\nThe supplier must provide 24/7 technical support.\nThe supplier must submit monthly service reports.'
 KB='Our product encrypts stored customer data with AES-256. Our support team provides 24/7 technical support.'
@@ -231,6 +231,15 @@ class WorkflowTests(unittest.TestCase):
         path=self.root/'long-table.pdf'; write_pdf(path,'Long table',table)
         from pypdf import PdfReader
         self.assertGreater(len(PdfReader(path).pages),1)
+
+    def test_korean_pdf_text_and_symbols(self):
+        from pypdf import PdfReader
+        from reportlab.pdfbase.ttfonts import TTFont
+        text='① 면적 120㎡, 온도 25℃ 이하로 甲과 乙이 합의합니다.'
+        path=self.root/'korean.pdf'; write_pdf(path,'한글 제안서',text)
+        self.assertIn(''.join(text.split()),''.join(PdfReader(path).pages[0].extract_text().split()))
+        glyphs=TTFont('coverage',str(korean_font())).face.charToGlyph
+        self.assertEqual([c for c in text if ord(c) not in glyphs],[])
 
 
 if __name__=='__main__': unittest.main(verbosity=2)

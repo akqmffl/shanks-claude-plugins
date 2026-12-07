@@ -9,7 +9,8 @@ Standard library only, so any Python 3.10+ can start it. Everything it installs 
 ~/.claude/skill-runtimes/rfp-response-checker-plus (override: RFP_CHECKER_HOME), never into the
 skill itself: a Python venv and the three pinned upstream repositories this workflow was built
 from. Those repositories are downloaded from their own GitHub pages at fixed commits; this skill
-does not carry copies of them.
+does not carry copies of them. A machine without Malgun Gothic (macOS, Linux) also gets Noto Sans KR
+for Korean PDF export.
 """
 import hashlib
 import io
@@ -35,6 +36,12 @@ UPSTREAM = [
     ('aniket-work--autonomous-rfp-agent', 'aniket-work/autonomous-rfp-agent', 'b8a1564fda0888592829fc62856478d47b53d702'),
     ('Satyapraveenv--ai-rfp-response-generator', 'Satyapraveenv/ai-rfp-response-generator', '8037670d9327e5428be813d4adc244b11d9737ad'),
 ]
+# Korean PDF font for machines without Malgun Gothic. Kept out of SPEC so Windows runtimes stay valid.
+MALGUN = Path('C:/Windows/Fonts/malgun.ttf')
+FONT = HOME / 'fonts' / 'NotoSansKR-Regular.ttf'
+FONT_URL = 'https://raw.githubusercontent.com/google/fonts/1c96438dec81b2b5078557d91315e31fb29b9462/ofl/notosanskr/NotoSansKR%5Bwght%5D.ttf'
+FONT_SHA256 = '194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252'
+FONTTOOLS = 'fonttools==4.69.1'
 SPEC = hashlib.sha256(json.dumps([PY_PACKAGES, UPSTREAM], sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -85,20 +92,47 @@ def fetch_upstream(folder, repo, commit):
     marker.write_text(commit + '\n', encoding='utf-8')
 
 
+def pip_install(*packages):
+    uv = shutil.which('uv')
+    if uv: run([uv, 'pip', 'install', '--python', venv_python(), *packages])
+    else: run([venv_python(), '-m', 'pip', 'install', '--disable-pip-version-check', *packages])
+
+
+def need_font():
+    return not MALGUN.is_file() and not FONT.is_file()
+
+
+def fetch_font():
+    say('  downloading Noto Sans KR')
+    with urllib.request.urlopen(FONT_URL, timeout=120) as response:
+        data = response.read()
+    if hashlib.sha256(data).hexdigest() != FONT_SHA256:
+        raise SystemExit('Noto Sans KR: the downloaded file does not match its pinned hash')
+    pip_install(FONTTOOLS)
+    FONT.parent.mkdir(parents=True, exist_ok=True)
+    variable, partial = FONT.with_name('variable.ttf'), FONT.with_name('partial.ttf')
+    variable.write_bytes(data)
+    # ReportLab ignores variation axes and would draw the default Thin weight, so fix it at Regular.
+    run([venv_python(), '-m', 'fontTools.varLib.instancer', variable, 'wght=400', '-o', partial], stdout=sys.stderr)
+    partial.replace(FONT)
+    variable.unlink()
+
+
 def setup():
     if sys.version_info < (3, 10):
         raise SystemExit('Python 3.10 or newer is required to set up RFP Response Checker Plus')
     HOME.mkdir(parents=True, exist_ok=True)
-    say(f'[1/2] Python packages -> {HOME / "venv"}')
-    uv = shutil.which('uv')
+    say(f'[1/3] Python packages -> {HOME / "venv"}')
     if not venv_python().is_file():
+        uv = shutil.which('uv')
         if uv: run([uv, 'venv', '--python', sys.executable, HOME / 'venv'])
         else: run([sys.executable, '-m', 'venv', HOME / 'venv'])
-    if uv: run([uv, 'pip', 'install', '--python', venv_python(), *PY_PACKAGES])
-    else: run([venv_python(), '-m', 'pip', 'install', '--disable-pip-version-check', *PY_PACKAGES])
-    say('[2/2] Pinned upstream references')
+    pip_install(*PY_PACKAGES)
+    say('[2/3] Pinned upstream references')
     for item in UPSTREAM:
         fetch_upstream(*item)
+    say('[3/3] Korean PDF font')
+    if need_font(): fetch_font()
     runtime = dict(spec=SPEC, python=str(venv_python()), vendor=str(HOME / 'vendor'))
     (HOME / 'runtime.json').write_text(json.dumps(runtime, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(check(), ensure_ascii=False))
@@ -114,6 +148,7 @@ def check():
     for folder, _, commit in UPSTREAM:
         marker = HOME / 'vendor' / folder / '.pinned'
         if not marker.is_file() or marker.read_text(encoding='utf-8').strip() != commit: missing.append('vendor ' + folder)
+    if need_font(): missing.append('Korean PDF font')
     return dict(ready=not missing, missing=missing, home=str(HOME), skill=str(ROOT), vendor=str(HOME / 'vendor'),
                 fix='' if not missing else f'python "{Path(__file__).resolve()}" setup')
 
