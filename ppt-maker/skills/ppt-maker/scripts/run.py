@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HOME = Path(os.environ.get('PPT_MAKER_HOME') or Path.home() / '.claude' / 'skill-runtimes' / NAME)
 WINDOWS = os.name == 'nt'
 
-PY_PACKAGES = ['lxml==6.1.1', 'openpyxl==3.1.5', 'python-docx==1.2.0', 'pdfplumber==0.11.9']
+PY_PACKAGES = ['lxml==6.1.1', 'openpyxl==3.1.5', 'python-docx==1.2.0', 'python-pptx==1.0.2', 'pdfplumber==0.11.9']
 NODE_PACKAGES = {'pptxgenjs': '4.0.1', 'playwright': '1.62.1'}
 # dir under <HOME>/upstream, GitHub owner/repo, pinned commit, digest of the tree at that commit.
 UPSTREAM = [

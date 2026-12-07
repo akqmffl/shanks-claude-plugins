@@ -1,6 +1,6 @@
 # Tool and file contracts · 1.1
 
-Every call is a request file `{workspace,action,data}` run as `python <skill>/scripts/run.py <request.json>` (see SKILL.md, Running the tools). capabilities/catalog/doctor need no workspace. Every mutation after prepare requires expected_revision, except patch_existing in a fresh output directory. Errors are explicit; never bypass a gate. Run long calls (gallery, sample, build, Office verification) in the background. Keep project outputs outside the skill, `~/.claude` and the upstream directories.
+Use ppt_read/ppt_write with `{workspace,action,data}`. CLI fallback: save that object as a request file and run `python <skill>/scripts/run.py <request.json>` (see SKILL.md, Running the tools). capabilities/catalog/doctor need no workspace. Every mutation after prepare requires expected_revision, except patch_existing in a fresh output directory. Errors are explicit; never bypass a gate. Run long command-line calls (gallery, sample, build, Office verification) in the background. Keep project outputs outside the skill, `~/.claude` and the upstream directories.
 
 ## Source analysis
 

@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$Deck,[Parameter(Mandatory=$true)][string]$Output)
+﻿param([Parameter(Mandatory=$true)][string]$Deck,[Parameter(Mandatory=$true)][string]$Output)
 $ErrorActionPreference='Stop'
 $deckPath=(Resolve-Path -LiteralPath $Deck).Path
 $outputPath=[IO.Path]::GetFullPath($Output)
