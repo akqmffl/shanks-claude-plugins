@@ -2,5 +2,6 @@
   "name": "ppt-maker",
   "version": "1.3.0",
   "description": "Source-grounded PPT planning, complete visual design selection, and editable native PowerPoint production. Claude Code edition of the Codex ppt-maker plugin.",
-  "author": {"name": "Shanks"}
+  "author": {"name": "Shanks"},
+  "license": "LicenseRef-Proprietary"
 }

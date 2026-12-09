@@ -1,5 +1,8 @@
 # shanks-personal: 개인용 Claude Code 플러그인
 
+> **라이선스: 독점 라이선스, 모든 권리 보유 (Proprietary, All Rights Reserved)**
+> 이 저장소는 공개되어 있지만 오픈소스가 아닙니다. 저작권자의 사전 서면 허락 없이 설치, 실행, 사용, 복제, 수정, 배포할 수 없습니다. 전문은 [LICENSE](LICENSE)에 있습니다.
+
 Codex 개인 마켓플레이스에 있던 두 플러그인을 Claude Code용으로 옮긴 것입니다.
 
 | 플러그인 | 스킬 | 하는 일 |
@@ -21,7 +24,7 @@ claude plugin install ppt-maker@shanks-personal --scope user
 claude plugin install rfp-response-checker-plus@shanks-personal --scope user
 ```
 
-공개 저장소라서 GitHub 로그인은 필요 없습니다. git만 설치돼 있으면 됩니다.
+공개 저장소라서 GitHub 로그인은 필요 없습니다. git만 설치돼 있으면 됩니다. 단, 설치는 저작권자 본인과 허락받은 사람만 할 수 있습니다(아래 "라이선스" 절).
 
 ## 처음 쓸 때 일어나는 일
 
@@ -66,3 +69,15 @@ claude plugin update rfp-response-checker-plus@shanks-personal
 ```bash
 ~/.claude/skill-runtimes/rfp-response-checker-plus/venv/Scripts/python.exe -X utf8 -B rfp-response-checker-plus/skills/rfp-response-checker-plus/tests/test_workbench.py
 ```
+
+## 라이선스
+
+Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved.
+
+- 이 저장소의 모든 파일(두 플러그인, 스킬, 스크립트, 문서, 마켓플레이스 정의)은 독점 라이선스를 따릅니다. 전문은 [LICENSE](LICENSE)이고, 같은 파일이 각 플러그인 폴더에도 들어 있습니다.
+- 저작권자의 사전 서면 허락 없이는 설치, 실행, 사용, 복제, 수정, 배포, 재배포, 다른 제품에 포함, AI 학습 데이터로 사용하는 것을 모두 금지합니다. 개인, 비영리 용도도 마찬가지입니다.
+- 저장소가 공개된 것은 저작권자가 여러 PC에 쉽게 설치하기 위해서이며, 사용 허락이 아닙니다. GitHub 이용 약관에 따른 보기와 GitHub 안 포크만 그 약관대로 허용됩니다.
+- 설치 때 내려받는 외부 저장소, 패키지, 글꼴은 이 저장소에 들어 있지 않으며 각자의 라이선스를 따릅니다.
+- 사용 허락은 이 저장소의 이슈로 문의합니다.
+
+This repository is publicly visible but is **not** open source. All rights reserved. No permission is granted to install, run, use, copy, modify or distribute any part of it without the copyright holder's prior written permission. See [LICENSE](LICENSE).
