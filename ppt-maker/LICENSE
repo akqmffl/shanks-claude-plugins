@@ -1,95 +1,118 @@
-독점 라이선스 (Proprietary License) — 모든 권리 보유
+비상업 라이선스 (Non-Commercial License)
 
-Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved.
+Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved
+except as granted below.
 
 적용 대상: 이 저장소(akqmffl/shanks-claude-plugins)에 들어 있는 모든 파일.
 ppt-maker, rfp-response-checker-plus 플러그인과 그 스킬, 스크립트, 참고 문서,
 설정 파일, 마켓플레이스 정의가 포함됩니다(이하 "본 소프트웨어").
 
-1. 권리 보유
-   본 소프트웨어의 저작권과 그 밖의 모든 권리는 저작권자에게 있습니다.
-   이 저장소가 공개되어 있다고 해서 사용 권한이 부여되는 것은 아닙니다.
+1. 허용: 개인·비영리 용도
+   아래 조건을 지키면 누구나 무료로 본 소프트웨어를 개인·비영리 용도로
+   설치, 실행, 사용, 복제, 수정할 수 있고, 원본 또는 수정본을 비상업적으로 배포할 수 있습니다.
+   가. 개인 용도: 개인의 학습, 연구, 취미, 개인 문서 작성 등 영리를 목적으로 하지 않는 사용
+   나. 비영리 용도: 학교, 공공 연구 기관, 비영리 단체, 정부·공공 기관이
+       영리를 목적으로 하지 않고 사용하는 경우
 
-2. 금지 사항
-   저작권자의 사전 서면 허락 없이 다음 행위를 할 수 없습니다.
-   가. 본 소프트웨어의 설치, 실행, 사용(개인, 업무, 상업, 비영리 용도 모두 포함)
-   나. 복제, 수정, 번역, 2차적 저작물 작성
-   다. 배포, 재배포, 게시, 판매, 대여, 재사용 허락(서브라이선스)
-   라. 다른 플러그인, 제품, 서비스에 본 소프트웨어의 전부 또는 일부를 포함하는 행위
-   마. 인공지능 모델의 학습, 미세 조정, 평가용 데이터로 사용하는 행위
+2. 금지: 상업적 이용
+   저작권자의 사전 서면 허락 없이는 본 소프트웨어를 상업적으로 이용할 수 없습니다.
+   상업적 이용에는 다음이 포함됩니다.
+   가. 본 소프트웨어 또는 수정본을 판매, 대여하거나 유료로 배포하는 행위
+   나. 유료 제품, 서비스, 플러그인, 구독, 컨설팅에 본 소프트웨어의 전부 또는 일부를
+       포함하거나, 그것을 이용해 대가를 받는 결과물(제안서, 발표 자료 등)을 만들어 주는 행위
+   다. 영리 기업이나 개인 사업자가 영업 활동(제안서·발표 자료 작성, 입찰 대응,
+       고객 업무 등)에 사용하는 행위
+   라. 상업적 인공지능 모델이나 서비스의 학습, 미세 조정, 평가용 데이터로 사용하는 행위
+   용도가 상업적인지 분명하지 않으면 저작권자에게 먼저 문의합니다.
 
-3. 허용되는 범위
-   가. 저작권자 본인은 모든 용도로 사용할 수 있습니다.
-   나. 저작권자에게 서면(전자 문서 포함)으로 허락받은 사람은 허락받은 범위 안에서만
-       사용할 수 있습니다.
-   다. GitHub 이용 약관이 GitHub 사용자에게 부여하는 범위(GitHub 웹에서 보기, GitHub 안에서
-       포크하기)는 그 약관에 따릅니다. 이 범위는 위 2항의 설치, 실행, 사용 권한을 포함하지 않습니다.
+3. 배포 조건
+   본 소프트웨어 또는 수정본을 배포할 때는
+   가. 이 LICENSE 파일 전문과 위 저작권 표시를 그대로 포함하고,
+   나. 수정본이면 수정했다는 사실을 밝히며,
+   다. 받는 사람에게도 이 라이선스와 같은 조건(상업적 이용 금지)을 적용해야 합니다.
 
-4. 제3자 구성 요소
+4. 저작권자
+   저작권자 본인은 상업적 용도를 포함한 모든 용도로 사용할 수 있습니다.
+   저작권자에게 서면(전자 문서 포함)으로 허락받은 사람은 허락받은 범위 안에서
+   상업적으로 이용할 수 있습니다.
+
+5. 제3자 구성 요소
    설치 단계(run.py setup)에서 내려받는 외부 저장소, Python과 Node 패키지, 글꼴은
    본 소프트웨어에 포함되지 않으며 각자의 라이선스를 따릅니다. 내역은
    rfp-response-checker-plus의 THIRD_PARTY_NOTICES.md·SOURCE.json과
    ppt-maker의 references/sources.md에 있습니다.
 
-5. 사용 허락 문의
+6. 상업적 이용 허락 문의
    GitHub 저장소 akqmffl/shanks-claude-plugins 의 이슈 또는 저작권자의 GitHub 계정으로
    문의합니다.
 
-6. 보증 부인과 책임 제한
-   허락받은 사용이라도 본 소프트웨어는 "있는 그대로" 제공되며, 명시적이든 묵시적이든
-   어떠한 보증도 하지 않습니다. 저작권자는 본 소프트웨어의 사용으로 생긴 어떠한 손해에도
-   책임지지 않습니다.
+7. 보증 부인과 책임 제한
+   본 소프트웨어는 "있는 그대로" 제공되며, 명시적이든 묵시적이든 어떠한 보증도 하지
+   않습니다. 저작권자는 본 소프트웨어의 사용으로 생긴 어떠한 손해에도 책임지지 않습니다.
 
-7. 위반 시
-   이 라이선스를 위반하면 허락받았던 권한도 즉시 소멸하며, 저작권자는 관련 법령에 따른
+8. 위반 시
+   이 라이선스를 위반하면 위 1항의 권한이 즉시 소멸하며, 저작권자는 관련 법령에 따른
    권리를 행사할 수 있습니다.
 
-8. 준거법
+9. 준거법
    이 라이선스는 대한민국 법률에 따릅니다. 한국어 본문과 아래 영어 번역이 다를 때는
    한국어 본문이 우선합니다.
 
 --------------------------------------------------------------------------------
 
-PROPRIETARY LICENSE — ALL RIGHTS RESERVED (English translation)
+NON-COMMERCIAL LICENSE (English translation)
 
-Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved.
+Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved
+except as granted below.
 
 This license covers every file in this repository (akqmffl/shanks-claude-plugins),
 including the ppt-maker and rfp-response-checker-plus plugins and their skills,
 scripts, reference documents, configuration and marketplace definition
 (the "Software").
 
-1. The copyright holder keeps all rights in the Software. The repository being
-   publicly visible does not grant any permission to use it.
+1. Permitted: personal and non-profit use. Subject to the conditions below,
+   anyone may, free of charge, install, run, use, copy and modify the Software
+   for personal or non-profit purposes, and distribute the original or modified
+   versions non-commercially.
+   (a) Personal use: individual study, research, hobby, personal documents and
+       other use not aimed at profit.
+   (b) Non-profit use: use by schools, public research institutes, non-profit
+       organisations and government or public bodies, not aimed at profit.
 
-2. Without the copyright holder's prior written permission, you may not:
-   (a) install, run or use the Software for any purpose, personal, business,
-       commercial or non-profit;
-   (b) copy, modify, translate or create derivative works of it;
-   (c) distribute, redistribute, publish, sell, rent or sublicense it;
-   (d) include all or part of it in another plugin, product or service;
-   (e) use it to train, fine-tune or evaluate any artificial intelligence model.
+2. Prohibited: commercial use. Without the copyright holder's prior written
+   permission, you may not use the Software commercially, including:
+   (a) selling, renting or distributing the Software or modified versions for a fee;
+   (b) including all or part of it in a paid product, service, plugin,
+       subscription or consulting offer, or using it to produce paid deliverables
+       (proposals, presentations and the like) for others;
+   (c) use by a for-profit company or sole proprietor in its business activities
+       (proposal or presentation writing, bid responses, client work and so on);
+   (d) using it to train, fine-tune or evaluate a commercial artificial
+       intelligence model or service.
+   If you are unsure whether a use is commercial, ask the copyright holder first.
 
-3. Permitted: (a) the copyright holder may use it for any purpose; (b) persons
-   with written (including electronic) permission from the copyright holder may
-   use it only within the scope of that permission; (c) viewing and forking on
-   GitHub as granted by the GitHub Terms of Service, which does not include the
-   right to install, run or use the Software.
+3. When distributing the Software or a modified version you must (a) include this
+   LICENSE file and the copyright notice unchanged, (b) state that you modified it,
+   if you did, and (c) pass it on under these same terms, including the ban on
+   commercial use.
 
-4. Repositories, Python and Node packages and fonts downloaded by the setup step
+4. The copyright holder may use the Software for any purpose, including commercial.
+   Persons with written (including electronic) permission from the copyright
+   holder may use it commercially within the scope of that permission.
+
+5. Repositories, Python and Node packages and fonts downloaded by the setup step
    (run.py setup) are not part of the Software and remain under their own
    licenses; see THIRD_PARTY_NOTICES.md and SOURCE.json in
    rfp-response-checker-plus and references/sources.md in ppt-maker.
 
-5. To ask for permission, open an issue on akqmffl/shanks-claude-plugins or
-   contact the copyright holder's GitHub account.
+6. To ask for commercial permission, open an issue on
+   akqmffl/shanks-claude-plugins or contact the copyright holder's GitHub account.
 
-6. Even where use is permitted, the Software is provided "AS IS", without
-   warranty of any kind, express or implied. The copyright holder is not liable
-   for any damage arising from its use.
+7. The Software is provided "AS IS", without warranty of any kind, express or
+   implied. The copyright holder is not liable for any damage arising from its use.
 
-7. Any breach ends every permission granted immediately, and the copyright holder
-   may enforce its rights under applicable law.
+8. Any breach ends the permissions in section 1 immediately, and the copyright
+   holder may enforce its rights under applicable law.
 
-8. This license is governed by the laws of the Republic of Korea. If the Korean
+9. This license is governed by the laws of the Republic of Korea. If the Korean
    text and this translation differ, the Korean text prevails.

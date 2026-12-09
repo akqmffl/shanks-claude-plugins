@@ -1,7 +1,7 @@
 # shanks-personal: 개인용 Claude Code 플러그인
 
-> **라이선스: 독점 라이선스, 모든 권리 보유 (Proprietary, All Rights Reserved)**
-> 이 저장소는 공개되어 있지만 오픈소스가 아닙니다. 저작권자의 사전 서면 허락 없이 설치, 실행, 사용, 복제, 수정, 배포할 수 없습니다. 전문은 [LICENSE](LICENSE)에 있습니다.
+> **라이선스: 비상업 라이선스 (Non-Commercial)**
+> 개인·비영리 용도로는 누구나 무료로 설치, 사용, 수정, 비상업적 재배포할 수 있습니다. 상업적 이용(판매, 유료 제품·서비스에 포함, 영리 기업의 업무 사용 등)은 저작권자의 사전 서면 허락이 필요합니다. 전문은 [LICENSE](LICENSE)에 있습니다.
 
 Codex 개인 마켓플레이스에 있던 두 플러그인을 Claude Code용으로 옮긴 것입니다.
 
@@ -24,7 +24,7 @@ claude plugin install ppt-maker@shanks-personal --scope user
 claude plugin install rfp-response-checker-plus@shanks-personal --scope user
 ```
 
-공개 저장소라서 GitHub 로그인은 필요 없습니다. git만 설치돼 있으면 됩니다. 단, 설치는 저작권자 본인과 허락받은 사람만 할 수 있습니다(아래 "라이선스" 절).
+공개 저장소라서 GitHub 로그인은 필요 없습니다. git만 설치돼 있으면 됩니다. 상업적으로 쓰려면 먼저 허락을 받아야 합니다(아래 "라이선스" 절).
 
 ## 처음 쓸 때 일어나는 일
 
@@ -72,12 +72,13 @@ claude plugin update rfp-response-checker-plus@shanks-personal
 
 ## 라이선스
 
-Copyright (c) 2026 Shanks (GitHub: akqmffl). All rights reserved.
+Copyright (c) 2026 Shanks (GitHub: akqmffl).
 
-- 이 저장소의 모든 파일(두 플러그인, 스킬, 스크립트, 문서, 마켓플레이스 정의)은 독점 라이선스를 따릅니다. 전문은 [LICENSE](LICENSE)이고, 같은 파일이 각 플러그인 폴더에도 들어 있습니다.
-- 저작권자의 사전 서면 허락 없이는 설치, 실행, 사용, 복제, 수정, 배포, 재배포, 다른 제품에 포함, AI 학습 데이터로 사용하는 것을 모두 금지합니다. 개인, 비영리 용도도 마찬가지입니다.
-- 저장소가 공개된 것은 저작권자가 여러 PC에 쉽게 설치하기 위해서이며, 사용 허락이 아닙니다. GitHub 이용 약관에 따른 보기와 GitHub 안 포크만 그 약관대로 허용됩니다.
+- 이 저장소의 모든 파일(두 플러그인, 스킬, 스크립트, 문서, 마켓플레이스 정의)은 비상업 라이선스를 따릅니다. 전문은 [LICENSE](LICENSE)이고, 같은 파일이 각 플러그인 폴더에도 들어 있습니다.
+- 허용: 개인 용도(학습, 연구, 취미, 개인 문서 작성)와 비영리 용도(학교, 공공 연구 기관, 비영리 단체, 공공 기관)로 설치, 실행, 수정, 비상업적 재배포를 자유롭게 할 수 있습니다.
+- 금지(사전 서면 허락 필요): 판매·대여·유료 배포, 유료 제품·서비스·컨설팅에 포함, 대가를 받는 결과물 제작, 영리 기업·개인 사업자의 영업 활동(제안서·발표 자료 작성, 입찰 대응 등)에 사용, 상업적 AI 학습 데이터로 사용.
+- 재배포할 때는 LICENSE 전문과 저작권 표시를 그대로 넣고, 수정했으면 그 사실을 밝히며, 같은 조건(상업적 이용 금지)으로 넘겨야 합니다.
 - 설치 때 내려받는 외부 저장소, 패키지, 글꼴은 이 저장소에 들어 있지 않으며 각자의 라이선스를 따릅니다.
-- 사용 허락은 이 저장소의 이슈로 문의합니다.
+- 상업적 이용 허락은 이 저장소의 이슈로 문의합니다.
 
-This repository is publicly visible but is **not** open source. All rights reserved. No permission is granted to install, run, use, copy, modify or distribute any part of it without the copyright holder's prior written permission. See [LICENSE](LICENSE).
+Free for personal and non-profit use, including modification and non-commercial redistribution under the same terms. **Commercial use requires the copyright holder's prior written permission.** See [LICENSE](LICENSE).
