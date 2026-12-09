@@ -1,5 +1,6 @@
 ---
 name: ppt-maker
+disable-model-invocation: true
 description: Build editable PowerPoint presentations using a source-grounded planning harness, explicit feature mapping, all-design visual gallery and user design selection. Use for PPT creation, redesign, native tables/charts, speaker notes and presentation exports ("PPT 만들어줘", "발표자료 제작", "PPT Maker").
 ---
 

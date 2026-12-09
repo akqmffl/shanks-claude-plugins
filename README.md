@@ -10,6 +10,8 @@ Codex 개인 마켓플레이스에 있던 두 플러그인을 Claude Code용으�
 | `ppt-maker` | `/ppt-maker:ppt-maker` | 자료 분석 → 제작 계획 → 전체 디자인 갤러리에서 선택 → 편집 가능한 PPTX 제작과 PowerPoint 검증 |
 | `rfp-response-checker-plus` | `/rfp-response-checker-plus:rfp-response-checker-plus` | RFP 요구사항 추출 → 대응 검사 → 근거 기반 제안서 작성 → 경쟁 비교 → Word·PDF·Excel 내보내기 |
 
+두 스킬은 표의 `/` 명령으로 부를 때만 로드됩니다. 평소 대화에서는 스킬 설명이 컨텍스트에 들어가지 않고, Claude가 스스로 실행하지도 않습니다.
+
 ## 다른 PC에 설치
 
 ```bash

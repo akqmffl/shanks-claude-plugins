@@ -1,5 +1,6 @@
 ---
 name: rfp-response-checker-plus
+disable-model-invocation: true
 description: Extract RFP requirements, check response coverage, research supplier evidence, draft and revise proposals, compare competitors, and export evidence-linked Word/PDF/Excel packages with one self-contained RFP workflow ("RFP 분석", "제안서 작성", "요구사항 대응표", "RFP Response Checker Plus").
 ---
 
